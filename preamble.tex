@@ -2,7 +2,10 @@
 % Every page uses these packages, environments, and macros — nothing else.
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath, amssymb, amsthm}
-\usepackage{enumitem}
+% No enumitem: part labels (a), (b), (c) are set with plain LaTeX below,
+% so the book builds on texlive-latex-base + texlive-latex-recommended.
+\renewcommand{\theenumi}{\alph{enumi}}
+\renewcommand{\labelenumi}{(\theenumi)}
 \usepackage{hyperref}
 \usepackage{xcolor}
 
