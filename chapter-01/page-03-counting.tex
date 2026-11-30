@@ -1,0 +1,66 @@
+\section{Page 3: Counting Outcomes}
+\label{pg:counting}
+
+\noindent\textbf{Concepts.} Equally likely outcomes, the multiplication principle, counting by complement, counting by cases, count versus probability.
+
+A probability is a fraction: favourable over total. This page is about getting the two numbers --- counting the outcomes. The homework problem behind it rolls three fair dice; the lesson does not repeat that problem. It teaches the counting in symbols first, then in five different word problems.
+
+\subsection{Equally likely outcomes}
+
+\begin{definition}
+If every outcome in $\Om$ is equally likely, then for any event $E$,
+\[
+P(E) = \frac{|E|}{|\Om|}.
+\]
+\end{definition}
+\index{equally likely outcomes}
+
+The probability is a count divided by a count. The work is counting: how many outcomes are in $E$, and how many are in $\Om$.
+
+\subsection{The multiplication principle}
+
+\begin{definition}
+If a procedure has $k$ stages, with $m_1$ possibilities at the first, $m_2$ at the second, and so on, then there are $m_1 \cdot m_2 \cdots m_k$ ordered outcomes.
+\end{definition}
+\index{multiplication principle}
+
+Each choice at one stage pairs with every choice at the next. For three dice, each die has $6$ faces, so there are $6 \cdot 6 \cdot 6 = 6^3 = 216$ ordered outcomes. Order matters here because the dice are distinguished --- a first, a second, and a third --- so $(1, 2, 6)$ and $(6, 2, 1)$ are different outcomes.
+
+\subsection{Counting by complement}
+
+For ``at least one'', count the opposite and subtract. If $E$ is ``at least one six'', then $E^c$ is ``no six'': every die shows one of the other five faces. So
+\[
+P(\text{at least one six}) = 1 - P(\text{no six}) = 1 - \frac{5^3}{6^3}.
+\]
+The ``none'' case is usually the easy count --- it is a single pattern (all ``not''), while ``at least one'' splits into many cases.
+\index{at least one}
+
+\subsection{Counting by cases}
+
+For ``exactly $k$'', split by which positions do the thing, and add the cases. For exactly one six in three dice: the six can be on the first, the second, or the third die --- $3$ positions --- and the other two dice each have $5$ choices. So
+\[
+|\text{exactly one six}| = 3 \cdot 5^2 = 75, \qquad P = \frac{75}{216}.
+\]
+The cases are disjoint (the six cannot be on two dice at once), so they add. The number of positions is the number of cases.
+\index{counting by cases}
+
+\subsection{Count versus probability}
+
+$|E|$ is a count: a whole number, and it can never exceed $|\Om|$. $P(E) = |E| / |\Om|$ is a probability: a number between $0$ and $1$. Never write a count where a probability belongs --- ``$18$'' is a count of outcomes, not a probability; the probability is $18/36 = 1/2$.
+
+\subsection{Sample Problem}
+
+Let $\Om$ be the ordered triples $(x, y, z)$ with $x, y, z \in \{1, 2, \dots, n\}$. Let $A$ be ``no coordinate equals $n$'' and $B$ be ``at least one coordinate equals $n$''.
+\begin{enumerate}
+\item Find $|\Om|$.
+\item Find $|A|$ and $P(A)$.
+\item Find $P(B)$.
+\end{enumerate}
+
+\textbf{Solution.} (a) Each coordinate has $n$ choices, so $|\Om| = n \cdot n \cdot n = n^3$. (b) For $A$, each coordinate must avoid $n$, so each has $n - 1$ choices: $|A| = (n - 1)^3$, and $P(A) = (n - 1)^3 / n^3$. (c) $B$ is the complement of $A$, so $P(B) = 1 - P(A) = 1 - (n - 1)^3 / n^3$. Check with $n = 6$: $|\Om| = 216$, $|A| = 125$, $P(A) = 125/216$, and $P(B) = 91/216$.
+
+\subsection{Where this goes}
+
+Counting turns ``equally likely'' into numbers: the probability is favourable over total, and the work is counting both. ``At least one'' by complement is the move you will reuse everywhere --- the ``none'' case is almost always the easy count. ``Exactly $k$'' by cases is the seed of the binomial distribution in Chapter 2, where the cases get a name: $\binom{n}{k}$. Ordered versus unordered is the next page: these counts all assumed order matters.
+
+Work the \problemslink{pg:counting-problems}{word problems} next.
