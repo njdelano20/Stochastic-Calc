@@ -1,0 +1,96 @@
+\section{Page 2: The Measure}
+\label{pg:measure}
+
+\noindent\textbf{Concepts.} The three axioms, complement rule, addition rule, the four atoms, mutually exclusive.
+
+A probability is a number attached to an event. This page says which numbers are allowed, and how the number for a combination of events follows from the numbers for the parts. The homework problem behind it gives $P(A) = 0.62$, $P(B) = 0.47$, and $P(A \cap B) = 0.25$; the lesson does not repeat that problem. It teaches the same rules in symbols first, then in five different word problems.
+
+\subsection{The three axioms}
+
+\begin{definition}
+A probability measure $P$ assigns a number to every event, and it obeys three rules:\index{probability axioms}
+\begin{itemize}
+\item $P(\Om) = 1$: something happens.
+\item $P(A) \geq 0$ for every event $A$: no negative probabilities.
+\item If $A \cap B = \emptyset$, then $P(A \cup B) = P(A) + P(B)$: disjoint events add.
+\end{itemize}
+\end{definition}
+
+These are the only rules. Everything else in this page is derived from them --- no new assumptions, just consequences.
+
+\subsection{The complement rule}
+
+\begin{definition}
+For any event $A$,
+\[
+P(A^c) = 1 - P(A).
+\]
+\end{definition}
+\index{complement rule}
+
+Derivation: $A$ and $A^c$ are disjoint ($A \cap A^c = \emptyset$), and together they are everything ($A \cup A^c = \Om$). By the third axiom, $P(A) + P(A^c) = P(\Om)$, and by the first, $P(\Om) = 1$. So $P(A) + P(A^c) = 1$, and $P(A^c) = 1 - P(A)$. The complement of ``$A$ happens'' is ``$A$ does not happen'', and their probabilities add to $1$.
+
+\subsection{The addition rule}
+
+\begin{definition}
+For any events $A$ and $B$,
+\[
+P(A \cup B) = P(A) + P(B) - P(A \cap B).
+\]
+\end{definition}
+\index{addition rule}
+
+Derivation: split $A \cup B$ into three disjoint pieces --- $A$ only, both, $B$ only. $P(A)$ is $A$ only plus both; $P(B)$ is $B$ only plus both. Adding $P(A)$ and $P(B)$ counts both twice, once in each. Subtract it once and the count is right. The subtraction is the whole content: ``or'' double-counts the overlap.
+
+\subsection{The four atoms}
+
+For two events $A$ and $B$, every outcome is in exactly one of four atoms:\index{atoms}
+\[
+\text{both} = A \cap B, \qquad \text{$A$ only} = A \cap B^c, \qquad \text{$B$ only} = A^c \cap B, \qquad \text{neither} = A^c \cap B^c.
+\]
+The atoms are disjoint and their union is $\Om$, so their probabilities add to $1$. Everything about two events is a sum of atoms:
+\[
+P(A) = \text{both} + \text{$A$ only}, \qquad P(B) = \text{both} + \text{$B$ only},
+\]
+\[
+P(A \cup B) = \text{both} + \text{$A$ only} + \text{$B$ only}, \qquad P(\text{neither}) = 1 - P(A \cup B).
+\]
+When a problem gives you two of the four numbers, the atoms are how you find the other two.
+
+\subsection{Mutually exclusive}
+
+\begin{definition}
+$A$ and $B$ are \emph{mutually exclusive}\index{mutually exclusive} if they cannot happen together: $A \cap B = \emptyset$, so $P(A \cap B) = 0$.
+\end{definition}
+
+The test is the joint: if $P(A \cap B) = 0$, the events are mutually exclusive; if $P(A \cap B) > 0$, they are not --- they share outcomes. Mutual exclusivity is about happening at the same time, not about conditioning.
+
+\subsection{Sample Problem}
+
+Let $P(A) = a$, $P(B) = b$, and $P(A \cap B) = c$.
+\begin{enumerate}
+\item Find $P(A \cup B)$ in terms of $a$, $b$, and $c$.
+\item Find $P(A^c \cap B^c)$.
+\item Find $P(A \cap B^c)$.
+\item What must $c$ be for $A$ and $B$ to be mutually exclusive?
+\end{enumerate}
+
+\textbf{Solution.} (a) By the addition rule,
+\[
+P(A \cup B) = a + b - c.
+\]
+(b) $A^c \cap B^c$ is ``neither'', the complement of the union: $A^c \cap B^c = (A \cup B)^c$. By the complement rule,
+\[
+P(A^c \cap B^c) = 1 - P(A \cup B) = 1 - a - b + c.
+\]
+(c) $A$ is ``both'' plus ``$A$ only'', so $A$ only is $P(A)$ minus the joint:
+\[
+P(A \cap B^c) = a - c.
+\]
+(d) Mutually exclusive means the joint is $0$, so $c = 0$. Check with $a = 0.62$, $b = 0.47$, $c = 0.25$: the union is $0.62 + 0.47 - 0.25 = 0.84$, neither is $1 - 0.84 = 0.16$, and $A$ only is $0.62 - 0.25 = 0.37$. And $c = 0.25 \neq 0$, so $A$ and $B$ are not mutually exclusive.
+
+\subsection{Where this goes}
+
+The measure $P$ is the second part of the probability triple $(\Om, \mathcal{F}, P)$: Page 1 built the space and the events, this page put numbers on them. The four atoms are the bookkeeping for any two events --- whenever a problem gives two numbers and asks for a third, split into atoms first. Mutually exclusive returns in Chapter 2, set against independence: the zero-overlap test against the product test. The addition rule is the ``or'' rule; the complement rule is the ``not'' rule. Between them they answer almost every two-event question.
+
+Work the \problemslink{pg:measure-problems}{word problems} next.
