@@ -19,3 +19,10 @@
 
 \newcommand{\Om}{\Omega}
 \newcommand{\set}[1]{\left\{#1\right\}}
+
+% Cross-links between the pieces. In the book these are internal links;
+% a standalone component PDF renews the ones that point outside itself
+% to links to that piece's PDF on GitHub.
+\newcommand{\answerslink}[1]{\hyperref[ans:event-space]{#1}}
+\newcommand{\lessonlink}[1]{\hyperref[pg:event-space]{#1}}
+\newcommand{\problemslink}[1]{\hyperref[pg:problems]{#1}}
