@@ -11,6 +11,7 @@ A textbook built from Roman Paolucci's Free College Stochastic Processes course.
 
 ## Layout
 
+- `textbook.pdf` — the built book. Open this to read it; the `.tex` files are the source.
 - `textbook.tex` — the main document. Compile it.
 - `preamble.tex` — the format.
 - `chapter-01/` — Chapter 1: Probability Foundations. `page-01-event-space.tex` is Page 1; `page-01-answers.tex` holds its answers.
