@@ -23,6 +23,7 @@
 % Cross-links between the pieces. In the book these are internal links;
 % a standalone component PDF renews the ones that point outside itself
 % to links to that piece's PDF on GitHub.
-\newcommand{\answerslink}[1]{\hyperref[ans:event-space]{#1}}
-\newcommand{\lessonlink}[1]{\hyperref[pg:event-space]{#1}}
-\newcommand{\problemslink}[1]{\hyperref[pg:problems]{#1}}
+% Usage: \answerslink{label}{text}, \lessonlink{label}{text}, \problemslink{label}{text}.
+\newcommand{\answerslink}[2]{\hyperref[#1]{#2}}
+\newcommand{\lessonlink}[2]{\hyperref[#1]{#2}}
+\newcommand{\problemslink}[2]{\hyperref[#1]{#2}}
