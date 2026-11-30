@@ -18,6 +18,15 @@ Every piece of the book is a PDF you can open and read. The `.tex` files are the
 - `chapter-01/page-01-event-space.pdf` — Page 1, the lesson: the event space, with the symbolic sample problem.
 - `chapter-01/page-01-problems.pdf` — Page 1, the five word problems.
 - `chapter-01/page-01-answers.pdf` — Page 1, the answers.
+- `chapter-01/page-02-measure.pdf` — Page 2, the lesson: the measure (axioms, complement, addition, atoms, mutually exclusive).
+- `chapter-01/page-02-measure-problems.pdf` — Page 2, the five word problems.
+- `chapter-01/page-02-measure-answers.pdf` — Page 2, the answers.
+- `chapter-01/page-03-counting.pdf` — Page 3, the lesson: counting outcomes (equally likely, multiplication, complement, cases).
+- `chapter-01/page-03-counting-problems.pdf` — Page 3, the five word problems.
+- `chapter-01/page-03-counting-answers.pdf` — Page 3, the answers.
+- `chapter-01/page-04-ordered.pdf` — Page 4, the lesson: ordered versus unordered (permutations, combinations, swap test, subgroups).
+- `chapter-01/page-04-ordered-problems.pdf` — Page 4, the five word problems.
+- `chapter-01/page-04-ordered-answers.pdf` — Page 4, the answers.
 - `textbook.tex` — the main document, which assembles the pieces into the book.
 - `preamble.tex` — the format.
 - `chapter-01/` — Chapter 1: Probability Foundations. Each page has a lesson file, a problems file, and an answers file.
