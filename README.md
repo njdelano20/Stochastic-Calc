@@ -40,7 +40,7 @@ Every file here is a PDF you can open and read.
 - `chapter-01/page-08-independence.pdf` — Page 8, the lesson: independence and mutual exclusivity (product test, zero-overlap test, the theorem).
 - `chapter-01/page-08-independence-problems.pdf` — Page 8, the five word problems.
 - `chapter-01/page-08-independence-answers.pdf` — Page 8, the answers.
-- `chapter-01/quiz-01.pdf` — Chapter 1 Quiz: four problems, one for each of the first four pages. The answers are not in this repo — take it alone and send your work for grading.
+- `chapter-01/quiz-01.pdf` — Chapter 1 Quiz: eight fresh problems, one for each page. The answers are not in this repo — take it alone and send your work for grading.
 - `chapter-01/` — Chapter 1: Probability Foundations. Each page has a lesson, a problems file, and an answers file.
 - `chapter-02/page-09-pmf.pdf` — Page 9, the lesson: a discrete probability law (PMF, normalization, CDF).
 - `chapter-02/page-09-pmf-problems.pdf` — Page 9, the five word problems.
@@ -78,6 +78,7 @@ Every file here is a PDF you can open and read.
 - `chapter-02/page-20-thinning.pdf` — Page 20, the lesson: Poisson thinning and synthesis (thinning, total expectation, total variance).
 - `chapter-02/page-20-thinning-problems.pdf` — Page 20, the five word problems.
 - `chapter-02/page-20-thinning-answers.pdf` — Page 20, the answers.
+- `chapter-02/quiz-02.pdf` — Chapter 2 Quiz: twelve fresh problems, one for each page. The answers are not in this repo — take it alone and send your work for grading.
 - `chapter-02/` — Chapter 2: Random Variables, Expectation, and Synthesis. Each page has a lesson, a problems file, and an answers file.
 
 ## Finding things
