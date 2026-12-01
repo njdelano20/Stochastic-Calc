@@ -8,6 +8,7 @@ A textbook built from Roman Paolucci's Free College Stochastic Processes course.
 - Each page holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
 - One LaTeX format for the whole book. Every page uses it and nothing else.
 - Answers live apart from the questions, in the appendix.
+- The Chapter 1 Quiz is the exception to the answers rule: its answers are held for grading and are not in this repo.
 
 ## Layout
 
@@ -27,6 +28,7 @@ Every file here is a PDF you can open and read.
 - `chapter-01/page-04-ordered.pdf` — Page 4, the lesson: ordered versus unordered (permutations, combinations, swap test, subgroups).
 - `chapter-01/page-04-ordered-problems.pdf` — Page 4, the five word problems.
 - `chapter-01/page-04-ordered-answers.pdf` — Page 4, the answers.
+- `chapter-01/quiz-01.pdf` — Chapter 1 Quiz: four problems, one per page. The answers are not in this repo — take it alone and send your work for grading.
 - `chapter-01/` — Chapter 1: Probability Foundations. Each page has a lesson, a problems file, and an answers file.
 
 ## Finding things
