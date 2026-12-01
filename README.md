@@ -6,12 +6,12 @@ A textbook built from Roman Paolucci's Free College Stochastic Processes course.
 
 - The homework problem itself never appears in a page. It stays in the weekly homework.
 - Each page holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
-- One LaTeX format for the whole book: `preamble.tex` is the single format. Every page uses it and nothing else.
-- Answers live apart from the questions: `chapter-XX/page-YY-answers.tex`, input as an appendix.
+- One LaTeX format for the whole book. Every page uses it and nothing else.
+- Answers live apart from the questions, in the appendix.
 
 ## Layout
 
-Every piece of the book is a PDF you can open and read. The `.tex` files are the source the PDFs are built from.
+Every file here is a PDF you can open and read.
 
 - `textbook.pdf` — the whole book.
 - `preamble.pdf` — the format, rendered: packages, macros, environments, labels, links, and how to build.
@@ -27,9 +27,7 @@ Every piece of the book is a PDF you can open and read. The `.tex` files are the
 - `chapter-01/page-04-ordered.pdf` — Page 4, the lesson: ordered versus unordered (permutations, combinations, swap test, subgroups).
 - `chapter-01/page-04-ordered-problems.pdf` — Page 4, the five word problems.
 - `chapter-01/page-04-ordered-answers.pdf` — Page 4, the answers.
-- `textbook.tex` — the main document, which assembles the pieces into the book.
-- `preamble.tex` — the format.
-- `chapter-01/` — Chapter 1: Probability Foundations. Each page has a lesson file, a problems file, and an answers file.
+- `chapter-01/` — Chapter 1: Probability Foundations. Each page has a lesson, a problems file, and an answers file.
 
 ## Finding things
 
@@ -37,8 +35,8 @@ Every piece of the book is a PDF you can open and read. The `.tex` files are the
 - The Index at the back of the book lists every concept with the page it is taught on; its page numbers are links.
 - The PDF outline (bookmarks in your reader) lists every chapter and page; the table of contents links to them too.
 - Inside the book, page mentions are links: the lesson links to the word problems, the word problems link to their answers in the appendix, and the answers link back to the lesson. In a standalone piece, those links point at the other piece's PDF instead.
-- The repo itself is searchable: searching the repo for a term finds the page file that teaches it.
+- The repo itself is searchable: searching the repo for a term finds the page that teaches it.
 
-## Compiling
+## About the source
 
-Run `./build_all.sh` — it builds the book and every component PDF. Or by hand: `pdflatex textbook.tex`, then `makeindex textbook`, then `pdflatex textbook.tex` twice more (table of contents, index, and links). Or upload the repo to Overleaf.
+This repo is the published book — PDFs only. The LaTeX source the PDFs are built from is held with Muse and is not in the repo's current files, but it remains in the repo's git history and can be put back any time. New pages are built from the source and pushed here as PDFs.
