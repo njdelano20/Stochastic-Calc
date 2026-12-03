@@ -38,6 +38,9 @@ Bayes' rule, prior and posterior, the base rate, the two errors, flipping the co
 Independence, mutually exclusive, the product test, the zero-overlap test, the theorem that mutually exclusive events with positive probabilities cannot be independent.
 [Word problems](chapter-01/page-08-independence-problems.pdf) · [Answers](chapter-01/page-08-independence-answers.pdf)
 
+### [Chapter 1 Dictionary](chapter-01/dictionary-01.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
 ### [Chapter 1 Quiz](chapter-01/quiz-01.pdf)
 Eight fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
@@ -91,14 +94,22 @@ Sample mean, its mean and variance, weak law of large numbers, central limit the
 Thinning, the thinned count is Poisson, law of total expectation, law of total variance, the exponential series.
 [Word problems](chapter-02/page-20-thinning-problems.pdf) · [Answers](chapter-02/page-20-thinning-answers.pdf)
 
+### [Chapter 2 Dictionary](chapter-02/dictionary-02.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
 ### [Chapter 2 Quiz](chapter-02/quiz-02.pdf)
 Twelve fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+### [Glossary](glossary.pdf)
+Every term in the book, alphabetical, one line each.
 
 ## How it works
 
 - The homework problem itself never appears in a lesson. It stays in the weekly homework.
 - Each lesson holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
 - Every definition and formula is explained in plain language alongside the formal version: what it means, so the symbols never stand alone.
+- Every formula that is introduced is derived, step by step, in numbered steps (1), (2), … with the terms that factor out or cancel crossed out, so you can see each move.
+- Terms are bolded where they are first introduced. Each chapter ends with a dictionary page collecting its terms, and the book ends with a full glossary.
 - Answers live apart from the questions, in the appendix. The chapter quizzes are the exception: their answers are held for grading and are not in this repo.
 - One LaTeX format for the whole book. Every page uses it and nothing else.
 - [preamble.pdf](preamble.pdf) — the format, rendered: packages, macros, environments, labels, links, and how to build.
