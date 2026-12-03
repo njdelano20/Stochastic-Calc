@@ -7,6 +7,7 @@ A textbook built from Roman Paolucci's Free College Stochastic Processes course.
 - The homework problem itself never appears in a page. It stays in the weekly homework.
 - Each page holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
 - One LaTeX format for the whole book. Every page uses it and nothing else.
+- Every definition and formula is explained in plain language alongside the formal version: what it means in ordinary words, so the symbols never stand alone.
 - Answers live apart from the questions, in the appendix.
 - The Chapter 1 Quiz is the exception to the answers rule: its answers are held for grading and are not in this repo.
 
