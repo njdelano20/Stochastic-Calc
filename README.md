@@ -51,7 +51,7 @@ PMF, normalization, CDF for a discrete variable, survival function.
 [Word problems](chapter-02/page-09-pmf-problems.pdf) · [Answers](chapter-02/page-09-pmf-answers.pdf)
 
 ### Lesson 10 — [The Binomial Distribution](chapter-02/page-10-binomial.pdf)
-Bernoulli trial, binomial PMF, mean np, variance np(1 − p), "at least k".
+Bernoulli trial, binomial PMF, mean np, variance np(1 − p), tails via the survival function.
 [Word problems](chapter-02/page-10-binomial-problems.pdf) · [Answers](chapter-02/page-10-binomial-answers.pdf)
 
 ### Lesson 11 — [The Poisson Distribution](chapter-02/page-11-poisson.pdf)
