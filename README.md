@@ -98,7 +98,7 @@ Twelve fresh problems, one for each lesson. The answers are not in this repo —
 
 - The homework problem itself never appears in a lesson. It stays in the weekly homework.
 - Each lesson holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
-- Every definition and formula is explained in plain language alongside the formal version: what it means in ordinary words, so the symbols never stand alone.
+- Every definition and formula is explained in plain language alongside the formal version: what it means, so the symbols never stand alone.
 - Answers live apart from the questions, in the appendix. The chapter quizzes are the exception: their answers are held for grading and are not in this repo.
 - One LaTeX format for the whole book. Every page uses it and nothing else.
 - [preamble.pdf](preamble.pdf) — the format, rendered: packages, macros, environments, labels, links, and how to build.
