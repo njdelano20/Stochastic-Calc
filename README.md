@@ -47,7 +47,7 @@ Eight fresh problems, one for each lesson. The answers are not in this repo — 
 ## Chapter 2: Random Variables, Expectation, and Synthesis
 
 ### Lesson 9 — [A Discrete Probability Law](chapter-02/page-09-pmf.pdf)
-PMF, normalization, CDF for a discrete variable, "at least" versus "less than".
+PMF, normalization, CDF for a discrete variable, survival function.
 [Word problems](chapter-02/page-09-pmf-problems.pdf) · [Answers](chapter-02/page-09-pmf-answers.pdf)
 
 ### Lesson 10 — [The Binomial Distribution](chapter-02/page-10-binomial.pdf)
