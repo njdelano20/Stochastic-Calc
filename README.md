@@ -103,14 +103,6 @@ Twelve fresh problems, one for each lesson. The answers are not in this repo —
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
-## Python companion: stochastic calculus for finance
-
-[python/](python/README.md) carries the course into continuous time, in code: nine Jupyter notebooks (Module 0 is a
-calculus refresher, worked alongside it) that build martingales, Brownian motion, the Ito integral, Ito's formula,
-SDEs, Girsanov and Black–Scholes, and finish with a Monte Carlo capstone. Every claim is checked by an `assert`
-(375 of them), and one at-the-money call is priced three independent ways — hedging, PDE and expectation — that agree
-to four decimal places. Each module has exercises graded by tests. Open the notebooks in Colab or run them with `uv`.
-
 ## How it works
 
 - The homework problem itself never appears in a lesson. It stays in the weekly homework.
