@@ -52,12 +52,12 @@ def p_basket_has_winner(n, w, k):
 
 def podiums(n, k):
     """Number of possible 1st..kth-place finishes among n stocks. Exact int."""
-    raise NotImplementedError
+    return math.perm(n, k)
 
 
 def baskets(n, k):
     """Number of possible k-stock baskets from n stocks. Exact int."""
-    raise NotImplementedError
+    return math.comb(n, k)
 
 
 # Stage 5: Sequential Sampling ---------------------------------------------
