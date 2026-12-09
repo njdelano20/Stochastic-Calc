@@ -37,11 +37,8 @@ def prob(A):
 
 def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
-    a = A.mean()
-    b = B.mean()
-    return np.array([])
+    return np.array([(A&B).mean(), (A & ~B).mean()][(~A & B).mean(), (~A & ~B).mean()])
     
-    raise NotImplementedError
 
 
 # Stage 3: Counting Outcomes -----------------------------------------------
