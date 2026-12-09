@@ -13,7 +13,18 @@ import numpy as np
 def events(a, b):
     """a, b: daily returns of two assets. Return a dict of boolean arrays with keys
     'A', 'B', 'A and B', 'A or B', 'not A', 'A only', 'neither'  (A = a up, B = b up)."""
-    raise NotImplementedError
+    A = a > 0
+    B = b > 0
+    return {
+        'A': A,
+        'B': B,
+        'A and B': (A & B),
+        'not A': ~A,
+        'A only': (A & ~B),
+        'neither': (~A & ~B) 
+    }
+
+    
 
 
 # Stage 2: The Measure -----------------------------------------------------
