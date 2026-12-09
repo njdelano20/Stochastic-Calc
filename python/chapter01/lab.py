@@ -90,7 +90,7 @@ def total_probability(p_given, p_parts):
 
 def bayes(prior, p_signal_if_event, p_signal_if_not):
     """P(event | signal)."""
-    raise NotImplementedError
+    return(prior*p_signal_if_event/(prior*p_signal_if_event + p_signal_if_not*(1-prior)))
 
 
 # Stage 8: Independence and Mutual Exclusivity ------------------------------
