@@ -6,7 +6,7 @@ Event arguments are boolean numpy arrays over the same days. "Up" means return >
 """
 
 import numpy as np
-
+import math
 
 # Stage 1: The Event Space -------------------------------------------------
 
@@ -46,9 +46,9 @@ def atoms(A, B):
 def p_basket_has_winner(n, w, k):
     """k of n stocks picked at random, no repeats; w of the n are winners.
     P(the basket holds at least one winner)."""
-    
-    raise NotImplementedError
-
+    p = (1 - w/n)
+    q = 1 - p
+    return 1 - (math.comb(n, k)*(p**k)*(q**(n-k)))
 
 # Stage 4: Ordered versus Unordered -----------------------------------------
 
