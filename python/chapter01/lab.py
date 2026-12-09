@@ -70,7 +70,7 @@ def cond_prob(A, B):
 def two_picks(n, w):
     """Two stocks picked one after the other, no repeats, from n with w winners.
     Return (P(1st is a winner), P(2nd is a winner | 1st was), P(both are winners))."""
-    raise NotImplementedError
+    return (w/n, (w-1)/(n-1), math.comb(w, 2)/math.comb(n, 2))
 
 
 # Stage 6: Partitions and Total Probability ---------------------------------
