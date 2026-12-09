@@ -37,7 +37,7 @@ def prob(A):
 
 def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
-    return np.array([(A&B).mean(), (A & ~B).mean()][(~A & B).mean(), (~A & ~B).mean()])
+    return np.array([[(A&B).mean(), (A & ~B).mean()][(~A & B).mean(), (~A & ~B).mean()]])
     
 
 
@@ -46,6 +46,7 @@ def atoms(A, B):
 def p_basket_has_winner(n, w, k):
     """k of n stocks picked at random, no repeats; w of the n are winners.
     P(the basket holds at least one winner)."""
+    
     raise NotImplementedError
 
 
