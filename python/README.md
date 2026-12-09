@@ -7,7 +7,7 @@ chapter's result.
 | Chapter | Project | You build | Status |
 |---|---|---|---|
 | 1 Probability foundations | [Market Odds](chapter01/market_odds.ipynb): the real odds in the market, from 11 years of SPY, VIX and Dow 30 data | `chapter01/lab.py` (8 stages, 12 functions) | ready |
-| 2 Random variables | Loan Book Risk Engine: credit risk from first principles | — | next |
+| 2 Random variables | [Loan Book Risk Engine](chapter02/loan_book.ipynb): expected loss, tail risk and a recession stress test for a 500-loan book, plus SPY reality checks | `chapter02/lab.py` (12 stages, 22 functions) | ready |
 | 3 Markov chains | Market regimes as a Markov chain | — | after chapter 3 is written |
 
 ## Working a chapter
@@ -15,7 +15,7 @@ chapter's result.
 ```powershell
 cd "C:\Users\Nick Delano\OneDrive\Documents\Finance\Stochastic-Calc\python"
 uv sync
-uv run pytest tests/test_ch01.py -v          # grade everything
+uv run pytest tests/test_ch01.py -v          # grade a chapter
 uv run pytest tests/test_ch01.py -k stage3   # grade one stage
 ```
 

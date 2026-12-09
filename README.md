@@ -111,7 +111,9 @@ functions, tests grade them, and a notebook runs them. See [python/](python/READ
 - **Chapter 1: [Market Odds](python/chapter01/market_odds.ipynb).** The actual odds in the market, from 11 years
   of SPY, VIX and Dow 30 daily data: events, frequencies, counting baskets, conditioning, volatility regimes,
   Bayes on a crash warning, and whether market days are independent.
-- **Chapter 2: Loan Book Risk Engine** (next).
+- **Chapter 2: [Loan Book Risk Engine](python/chapter02/loan_book.ipynb).** A risk report for a 500-loan book:
+  default-count laws, expected loss, correlated losses, a recession mixture, the CLT shortcut vs the real tail, and
+  compound Poisson losses, with SPY checks of Poisson arrivals, memorylessness and fat tails.
 
 ## How it works
 
