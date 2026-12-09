@@ -46,9 +46,7 @@ def atoms(A, B):
 def p_basket_has_winner(n, w, k):
     """k of n stocks picked at random, no repeats; w of the n are winners.
     P(the basket holds at least one winner)."""
-    p = (1 - w/n)
-    q = 1 - p
-    return 1 - (math.comb(n, k)*(p**k)*(q**(n-k)))
+    return 1 - (math.comb((n-w), k)/math.comb(n, k))
 
 # Stage 4: Ordered versus Unordered -----------------------------------------
 
