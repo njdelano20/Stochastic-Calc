@@ -32,13 +32,13 @@ def events(a, b):
 
 def prob(A):
     """P(A)."""
-    return len(A == True)/len(A)
+    return len(A.mean())
 
 
 def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
-    a = A ==True
-    b = B == True
+    a = A.mean()
+    b = B.mean()
     return np.array([[len(a & b)/len(A), len(a & ~b)/len(A)], [len(~a & b)/len(A), len(~a & ~b)/len(A)]])
     
     raise NotImplementedError
