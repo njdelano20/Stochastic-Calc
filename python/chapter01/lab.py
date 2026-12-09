@@ -83,7 +83,7 @@ def regimes(vix, cuts):
 
 def total_probability(p_given, p_parts):
     """p_given[i] = P(A | part i), p_parts[i] = P(part i). Return P(A)."""
-    raise NotImplementedError
+    return (np.asarray(p_given) * np.asarray(p_parts)).sum()
 
 
 # Stage 7: Bayes' Rule -----------------------------------------------------
