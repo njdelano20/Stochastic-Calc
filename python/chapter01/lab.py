@@ -64,7 +64,7 @@ def baskets(n, k):
 
 def cond_prob(A, B):
     """P(A | B)."""
-    return ((A & B).mean()/(b.mean()))
+    return ((A & B).mean()/(B.mean()))
 
 
 def two_picks(n, w):
