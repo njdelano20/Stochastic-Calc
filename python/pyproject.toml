@@ -1,7 +1,7 @@
 [project]
-name = "stochcalc"
-version = "0.1.0"
-description = "Stochastic calculus for finance, verified in Python: a companion to the Stochastic-Calc textbook"
+name = "stochcalc-labs"
+version = "0.2.0"
+description = "End-of-chapter Python projects for the Stochastic-Calc textbook"
 requires-python = ">=3.12"
 dependencies = ["numpy>=2.0", "scipy>=1.13", "matplotlib>=3.8"]
 
@@ -13,11 +13,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["stochcalc"]
+packages = ["common"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["exercise: Nick's exercises (skipped until implemented)"]
 
 [tool.uv]
 # The repo lives in OneDrive, which refuses hardlinks into the uv cache.
