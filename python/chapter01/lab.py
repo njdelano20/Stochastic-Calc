@@ -32,11 +32,15 @@ def events(a, b):
 
 def prob(A):
     """P(A)."""
-    raise NotImplementedError
+    return len(A == True)/len(A)
 
 
 def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
+    a = A ==True
+    b = B == True
+    return np.array([[len(a & b)/len(A), len(a & ~b)/len(A)], [len(~A & B)/len(A), len(~A & ~B)/len(A)]])
+    
     raise NotImplementedError
 
 
