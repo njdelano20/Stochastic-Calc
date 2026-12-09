@@ -88,8 +88,10 @@ def test_stage3_large():
 
 @pytest.mark.parametrize("n,k", [(5, 2), (7, 3), (6, 6), (8, 1), (6, 0)])
 def test_stage4_counts_match_enumeration(n, k):
-    assert attempt(L.podiums, n, k) == len(list(itertools.permutations(range(n), k)))
-    assert attempt(L.baskets, n, k) == len(list(itertools.combinations(range(n), k)))
+    assert attempt(L.podiums, n, k) == len(list(itertools.permutations(range(n), k))), \
+        "podiums: doesn't match listing every ordered finish"
+    assert attempt(L.baskets, n, k) == len(list(itertools.combinations(range(n), k))), \
+        "baskets: doesn't match listing every unordered basket"
 
 
 def test_stage4_exact_and_related():
@@ -142,9 +144,9 @@ def test_stage6_total_probability(market):
 
 
 # ---------------------------------------------------------------- stage 7
-
 def test_stage7_bayes_small():
-    assert attempt(L.bayes, 0.01, 0.9, 0.09) == pytest.approx(0.0917431, rel=1e-6)
+    assert attempt(L.bayes, 0.01, 0.9, 0.09) == pytest.approx(0.0917431, rel=1e-6), \
+        "hand case: 1% base rate, 90% hit rate, 9% false-alarm rate"
     assert L.bayes(0.5, 0.8, 0.8) == pytest.approx(0.5), "a signal equally likely either way changes nothing"
     assert L.bayes(0.3, 1.0, 0.0) == pytest.approx(1.0)
 

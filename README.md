@@ -103,6 +103,16 @@ Twelve fresh problems, one for each lesson. The answers are not in this repo —
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
+## Chapter projects (Python)
+
+Each chapter ends with a Python project that applies everything in it to real financial data: you write the
+functions, tests grade them, and a notebook runs them. See [python/](python/README.md).
+
+- **Chapter 1: [Market Odds](python/chapter01/market_odds.ipynb).** The actual odds in the market, from 11 years
+  of SPY, VIX and Dow 30 daily data: events, frequencies, counting baskets, conditioning, volatility regimes,
+  Bayes on a crash warning, and whether market days are independent.
+- **Chapter 2: Loan Book Risk Engine** (next).
+
 ## How it works
 
 - The homework problem itself never appears in a lesson. It stays in the weekly homework.

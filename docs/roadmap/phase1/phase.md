@@ -1,6 +1,6 @@
 ---
-name: Python companion v1
-nickname: Python v1
-status: done
+name: Chapter projects
+nickname: Projects
+status: active
 ---
-Stochastic calculus for finance in Python, one notebook + exercise set per module, worked alongside the calculus refresher. Library in python/stochcalc.
+One Python project per textbook chapter, applying it to real financial data. Replaced the M0-M8 stochastic-calculus companion on 2026-12-08 (Nick's call; that version is in git history, commit cef67c2).

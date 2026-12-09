@@ -1,6 +1,6 @@
 ---
-title: M0 Calculus toolkit
+title: Ch1 Market Odds
 status: done
-links: [phase2/b]
+links: [phase1/b, phase1/c]
 ---
-notebooks/src/m00_calculus.py, 27 asserts; exercises/m00.py (5 functions). Targets the product-rule and definite-integral gaps from the 2026-12-02 diagnostic.
+python/chapter01: 8 stages (one per lesson), 12 stub functions, 28 grader tests. Data: SPY, VIX, Dow 30 daily 2015-2025 (2,766 days). Verified: reference solutions pass, blank stubs skip, 7 planted mistakes all caught. Findings: big down days cluster 3.6x vs independence; VIX +15% warning lifts P(drop >2% tomorrow) from 3.5% to 6.7% (93% false alarms).

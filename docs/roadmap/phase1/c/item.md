@@ -1,6 +1,6 @@
 ---
-title: M2 Brownian motion
-status: done
-links: []
+title: Ch2 Loan Book Risk Engine
+status: planned
+links: [phase1/d]
 ---
-m02_brownian: 34 asserts, 5 exercises. Written by subagent 2026-12-04, reviewed 2026-12-05; passes with 3 shifted seed offsets.
+12 stages for lessons 9-20: PMF of one loan, binomial defaults, Poisson (and SPY >3% drop counts, overdispersed), exponential waits, EL = EAD x PD x LGD, correlated losses, joint PMF, severity density + SPY fat tails, pairwise vs mutual, boom/recession mixture, LLN/CLT credit VaR vs simulation, Poisson thinning. Approved in outline 2026-12-08.

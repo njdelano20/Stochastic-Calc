@@ -1,6 +1,6 @@
 ---
-title: M4 Ito's formula
+title: Keep the Python section in the root README
 status: done
 links: []
 ---
-m04_ito_formula: 44 asserts, 5 exercises. Written by subagent 2026-12-04, reviewed 2026-12-05; passes with 3 shifted seed offsets.
+The textbook rebuild rewrote README.md on 2026-12-08 and dropped the Python section; re-added. README rebuilds from the LaTeX side should keep it.
