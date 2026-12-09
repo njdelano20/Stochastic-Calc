@@ -19,6 +19,7 @@ def events(a, b):
         'A': A,
         'B': B,
         'A and B': (A & B),
+        'A or B': (A | B),
         'not A': ~A,
         'A only': (A & ~B),
         'neither': (~A & ~B) 
