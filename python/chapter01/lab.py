@@ -39,7 +39,7 @@ def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
     a = A ==True
     b = B == True
-    return np.array([[len(a & b)/len(A), len(a & ~b)/len(A)], [len(~A & B)/len(A), len(~A & ~B)/len(A)]])
+    return np.array([[len(a & b)/len(A), len(a & ~b)/len(A)], [len(~a & b)/len(A), len(~a & ~b)/len(A)]])
     
     raise NotImplementedError
 
