@@ -67,11 +67,15 @@ def load_lab(chapter: int):
 
 
 @contextlib.contextmanager
-def stage(n: int, title: str):
-    """Run a notebook cell that needs your code; if a function isn't written yet, say which and move on."""
-    print(f"-- Stage {n}: {title}")
+def stage(n: int, title: str, quiet: bool = False):
+    """Run a notebook cell that needs your code; if a function isn't written yet, say which and move on.
+
+    quiet=True prints nothing unless the stage is skipped (used by the odds sheet).
+    """
+    if not quiet:
+        print(f"-- Stage {n}: {title}")
     try:
         yield
     except NotImplementedError as e:
         fn = traceback.extract_tb(e.__traceback__)[-1].name
-        print(f"   (skipped: lab.{fn} isn't written yet)")
+        print(f"   (stage {n} skipped: lab.{fn} isn't written yet)")
