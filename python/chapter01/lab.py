@@ -78,7 +78,7 @@ def two_picks(n, w):
 def regimes(vix, cuts):
     """VIX levels and increasing cut points. Int array: each day's regime 0..len(cuts),
     regime i = [cuts[i-1], cuts[i]) (a level equal to a cut is in the higher regime)."""
-    raise NotImplementedError
+    return np.digitize(vix, cuts)
 
 
 def total_probability(p_given, p_parts):
