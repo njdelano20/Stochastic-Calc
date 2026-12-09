@@ -97,4 +97,4 @@ def bayes(prior, p_signal_if_event, p_signal_if_not):
 
 def independence_gap(A, B):
     """P(A and B) - P(A) P(B)."""
-    raise NotImplementedError
+    return (A&B).mean() - A.mean()*B.mean()
