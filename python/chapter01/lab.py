@@ -37,7 +37,7 @@ def prob(A):
 
 def atoms(A, B):
     """2x2 array: [[P(A and B), P(A and not B)], [P(not A and B), P(not A and not B)]]."""
-    return np.array([[(A&B).mean(), (A & ~B).mean()][(~A & B).mean(), (~A & ~B).mean()]])
+    return np.array([[(A&B).mean(), (A & ~B).mean()], [(~A & B).mean(), (~A & ~B).mean()]])
     
 
 
