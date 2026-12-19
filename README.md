@@ -364,6 +364,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 5 Quiz](chapter-05/quiz-05.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 6: Time Reversibility and Markov Chain Review
+
+### Lesson 81 — [Running the Chain Backward](chapter-06/page-81-time-reversal.pdf)
+Time reversal and the reversed chain.
+[Word problems](chapter-06/page-81-time-reversal-problems.pdf) · [Answers](chapter-06/page-81-time-reversal-answers.pdf)
+
+### Lesson 82 — [Reversed Transition Probabilities](chapter-06/page-82-reversed-transitions.pdf)
+Reversed transition probabilities from the stationary distribution.
+[Word problems](chapter-06/page-82-reversed-transitions-problems.pdf) · [Answers](chapter-06/page-82-reversed-transitions-answers.pdf)
+
+### Lesson 83 — [The Same Stationary Distribution Backward](chapter-06/page-83-reversal-stationary.pdf)
+Pair distribution; the reversed chain keeps $\pi$.
+[Word problems](chapter-06/page-83-reversal-stationary-problems.pdf) · [Answers](chapter-06/page-83-reversal-stationary-answers.pdf)
+
+### Lesson 84 — [When Backward Equals Forward](chapter-06/page-84-reversible-chain.pdf)
+Reversible chains; every two-state chain is reversible.
+[Word problems](chapter-06/page-84-reversible-chain-problems.pdf) · [Answers](chapter-06/page-84-reversible-chain-answers.pdf)
+
+### Lesson 85 — [Detailed Balance](chapter-06/page-85-detailed-balance.pdf)
+Detailed balance and probability flow.
+[Word problems](chapter-06/page-85-detailed-balance-problems.pdf) · [Answers](chapter-06/page-85-detailed-balance-answers.pdf)
+
+### Lesson 86 — [Checking Reversibility](chapter-06/page-86-checking-reversibility.pdf)
+Pairwise checks and the cycle criterion.
+[Word problems](chapter-06/page-86-checking-reversibility-problems.pdf) · [Answers](chapter-06/page-86-checking-reversibility-answers.pdf)
+
+### Lesson 87 — [Building a Chain with a Target Distribution](chapter-06/page-87-constructing-chains.pdf)
+Constructing reversible chains with a chosen stationary distribution.
+[Word problems](chapter-06/page-87-constructing-chains-problems.pdf) · [Answers](chapter-06/page-87-constructing-chains-answers.pdf)
+
+### Lesson 88 — [Birth--Death Chains Are Reversible](chapter-06/page-88-birth-death-reversible.pdf)
+Reflecting boundaries; the stationary recursion from detailed balance.
+[Word problems](chapter-06/page-88-birth-death-reversible-problems.pdf) · [Answers](chapter-06/page-88-birth-death-reversible-answers.pdf)
+
+### Lesson 89 — [Metropolis--Hastings](chapter-06/page-89-metropolis-hastings.pdf)
+Proposal, acceptance, and detailed balance by construction.
+[Word problems](chapter-06/page-89-metropolis-hastings-problems.pdf) · [Answers](chapter-06/page-89-metropolis-hastings-answers.pdf)
+
+### Lesson 90 — [The Acceptance Rule](chapter-06/page-90-acceptance-rule.pdf)
+Acceptance probabilities and the Hastings correction.
+[Word problems](chapter-06/page-90-acceptance-rule-problems.pdf) · [Answers](chapter-06/page-90-acceptance-rule-answers.pdf)
+
+### Lesson 91 — [Sampling from a Target](chapter-06/page-91-sampling-target.pdf)
+Markov chain Monte Carlo and burn-in.
+[Word problems](chapter-06/page-91-sampling-target-problems.pdf) · [Answers](chapter-06/page-91-sampling-target-answers.pdf)
+
+### Lesson 92 — [Sampling What You Cannot Normalize](chapter-06/page-92-unnormalized-target.pdf)
+Unnormalized targets; the constant cancels.
+[Word problems](chapter-06/page-92-unnormalized-target-problems.pdf) · [Answers](chapter-06/page-92-unnormalized-target-answers.pdf)
+
+### Lesson 93 — [Choosing the Right Tool](chapter-06/page-93-choosing-tool.pdf)
+Classify first, then choose: stationary, absorption, or time averages.
+[Word problems](chapter-06/page-93-choosing-tool-problems.pdf) · [Answers](chapter-06/page-93-choosing-tool-answers.pdf)
+
+### Lesson 94 — [Classification First, Again](chapter-06/page-94-classification-synthesis.pdf)
+Classes, periods, and long-run fractions in mixed chains.
+[Word problems](chapter-06/page-94-classification-synthesis-problems.pdf) · [Answers](chapter-06/page-94-classification-synthesis-answers.pdf)
+
+### Lesson 95 — [Stationary Synthesis](chapter-06/page-95-stationary-synthesis.pdf)
+Stationary distribution, mean recurrence, long-run rewards.
+[Word problems](chapter-06/page-95-stationary-synthesis-problems.pdf) · [Answers](chapter-06/page-95-stationary-synthesis-answers.pdf)
+
+### Lesson 96 — [Absorption Synthesis](chapter-06/page-96-absorption-synthesis.pdf)
+Fundamental matrix versus first-step equations.
+[Word problems](chapter-06/page-96-absorption-synthesis-problems.pdf) · [Answers](chapter-06/page-96-absorption-synthesis-answers.pdf)
+
+### Lesson 97 — [Long-Run Rewards and Reversibility](chapter-06/page-97-rewards-reversibility.pdf)
+Certifying $\pi$ by detailed balance, then averaging rewards.
+[Word problems](chapter-06/page-97-rewards-reversibility-problems.pdf) · [Answers](chapter-06/page-97-rewards-reversibility-answers.pdf)
+
+### Lesson 98 — [Ruin Meets the Long Run](chapter-06/page-98-ruin-and-stationary.pdf)
+Absorbing versus reflecting boundaries on the same steps.
+[Word problems](chapter-06/page-98-ruin-and-stationary-problems.pdf) · [Answers](chapter-06/page-98-ruin-and-stationary-answers.pdf)
+
+### Lesson 99 — [Capstone: A Market Regime Chain](chapter-06/page-99-capstone-regimes.pdf)
+Full analysis: classification, stationary, rewards, reversibility, hitting.
+[Word problems](chapter-06/page-99-capstone-regimes-problems.pdf) · [Answers](chapter-06/page-99-capstone-regimes-answers.pdf)
+
+### Lesson 100 — [Synthesis: Reversibility and Review](chapter-06/page-100-synthesis-reversibility.pdf)
+The Markov chain arc, closed; Poisson processes ahead.
+[Word problems](chapter-06/page-100-synthesis-reversibility-problems.pdf) · [Answers](chapter-06/page-100-synthesis-reversibility-answers.pdf)
+
+### [Chapter 6 Dictionary](chapter-06/dictionary-06.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 6 Quiz](chapter-06/quiz-06.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
