@@ -716,6 +716,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 9 Quiz](chapter-09/quiz-09.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 10: Compound Poisson Processes and Continuous-Time Markov Chains
+
+### Lesson 161 — [Jumps at Poisson Times](chapter-10/page-161-compound-process.pdf)
+Compound Poisson process, jump size, jump rate.
+[Word problems](chapter-10/page-161-compound-process-problems.pdf) · [Answers](chapter-10/page-161-compound-process-answers.pdf)
+
+### Lesson 162 — [The Mean Aggregate](chapter-10/page-162-mean-aggregate.pdf)
+Aggregate loss, conditioning on the count, Wald mean.
+[Word problems](chapter-10/page-162-mean-aggregate-problems.pdf) · [Answers](chapter-10/page-162-mean-aggregate-answers.pdf)
+
+### Lesson 163 — [Variance of a Compound Sum](chapter-10/page-163-variance-aggregate.pdf)
+Variance decomposition, mean square jump, independent increments.
+[Word problems](chapter-10/page-163-variance-aggregate-problems.pdf) · [Answers](chapter-10/page-163-variance-aggregate-answers.pdf)
+
+### Lesson 164 — [What the Jump Sizes Look Like](chapter-10/page-164-jump-distributions.pdf)
+Jump-size distribution, discrete jumps, distribution by conditioning.
+[Word problems](chapter-10/page-164-jump-distributions-problems.pdf) · [Answers](chapter-10/page-164-jump-distributions-answers.pdf)
+
+### Lesson 165 — [Aggregate Claims and Premiums](chapter-10/page-165-aggregate-claims.pdf)
+Expected value principle, safety loading, premium rate.
+[Word problems](chapter-10/page-165-aggregate-claims-problems.pdf) · [Answers](chapter-10/page-165-aggregate-claims-answers.pdf)
+
+### Lesson 166 — [Surplus, Premium Income, and Ruin](chapter-10/page-166-ruin-preview.pdf)
+Surplus process, net profit condition, drift of surplus.
+[Word problems](chapter-10/page-166-ruin-preview-problems.pdf) · [Answers](chapter-10/page-166-ruin-preview-answers.pdf)
+
+### Lesson 167 — [Jumps in a Log Price](chapter-10/page-167-jump-price-model.pdf)
+Log-price process, jump component, multiplicative jump.
+[Word problems](chapter-10/page-167-jump-price-model-problems.pdf) · [Answers](chapter-10/page-167-jump-price-model-answers.pdf)
+
+### Lesson 168 — [The Moment Generating Function](chapter-10/page-168-moment-generating.pdf)
+Moment generating function, exponential moment, compound mgf.
+[Word problems](chapter-10/page-168-moment-generating-problems.pdf) · [Answers](chapter-10/page-168-moment-generating-answers.pdf)
+
+### Lesson 169 — [A Chain That Moves in Continuous Time](chapter-10/page-169-continuous-time-chain.pdf)
+Continuous-time Markov chain, holding time, exponential clock in a state.
+[Word problems](chapter-10/page-169-continuous-time-chain-problems.pdf) · [Answers](chapter-10/page-169-continuous-time-chain-answers.pdf)
+
+### Lesson 170 — [Rates, Not Probabilities](chapter-10/page-170-transition-rates.pdf)
+Transition rate, total exit rate, small-interval probabilities.
+[Word problems](chapter-10/page-170-transition-rates-problems.pdf) · [Answers](chapter-10/page-170-transition-rates-answers.pdf)
+
+### Lesson 171 — [The Embedded Chain](chapter-10/page-171-embedded-chain.pdf)
+Embedded chain, embedded transition probability, mean holding time.
+[Word problems](chapter-10/page-171-embedded-chain-problems.pdf) · [Answers](chapter-10/page-171-embedded-chain-answers.pdf)
+
+### Lesson 172 — [The Two-State Chain, Solved](chapter-10/page-172-two-state-chain.pdf)
+Two-state chain, relaxation rate, long-run fraction.
+[Word problems](chapter-10/page-172-two-state-chain-problems.pdf) · [Answers](chapter-10/page-172-two-state-chain-answers.pdf)
+
+### Lesson 173 — [The Generator Matrix](chapter-10/page-173-generator-matrix.pdf)
+Generator matrix, diagonal entries, row sums.
+[Word problems](chapter-10/page-173-generator-matrix-problems.pdf) · [Answers](chapter-10/page-173-generator-matrix-answers.pdf)
+
+### Lesson 174 — [Transition Probabilities Over Time](chapter-10/page-174-transition-functions.pdf)
+Transition probability function, semigroup property, Chapman--Kolmogorov in continuous time.
+[Word problems](chapter-10/page-174-transition-functions-problems.pdf) · [Answers](chapter-10/page-174-transition-functions-answers.pdf)
+
+### Lesson 175 — [The Matrix Exponential](chapter-10/page-175-matrix-exponential.pdf)
+Matrix exponential, series definition, derivative of P(t).
+[Word problems](chapter-10/page-175-matrix-exponential-problems.pdf) · [Answers](chapter-10/page-175-matrix-exponential-answers.pdf)
+
+### Lesson 176 — [Computing P(t) for Two States](chapter-10/page-176-computing-transition.pdf)
+Explicit transition matrix, checking the limits, row sums over time.
+[Word problems](chapter-10/page-176-computing-transition-problems.pdf) · [Answers](chapter-10/page-176-computing-transition-answers.pdf)
+
+### Lesson 177 — [Which State First?](chapter-10/page-177-hitting-probabilities-ct.pdf)
+Hitting probability, rate ratios, first-step equations in rates.
+[Word problems](chapter-10/page-177-hitting-probabilities-ct-problems.pdf) · [Answers](chapter-10/page-177-hitting-probabilities-ct-answers.pdf)
+
+### Lesson 178 — [How Long to Get There](chapter-10/page-178-expected-hitting-times.pdf)
+Mean hitting time, holding-time cost, first-step time equations.
+[Word problems](chapter-10/page-178-expected-hitting-times-problems.pdf) · [Answers](chapter-10/page-178-expected-hitting-times-answers.pdf)
+
+### Lesson 179 — [Absorption in Continuous Time](chapter-10/page-179-absorbing-ctmc.pdf)
+Absorbing states in continuous time, absorption probability, expected absorption time.
+[Word problems](chapter-10/page-179-absorbing-ctmc-problems.pdf) · [Answers](chapter-10/page-179-absorbing-ctmc-answers.pdf)
+
+### Lesson 180 — [Synthesis: Jumps and Chains in Continuous Time](chapter-10/page-180-synthesis-compound-ctmc.pdf)
+Compound totals, rates and holding times, first steps.
+[Word problems](chapter-10/page-180-synthesis-compound-ctmc-problems.pdf) · [Answers](chapter-10/page-180-synthesis-compound-ctmc-answers.pdf)
+
+### [Chapter 10 Dictionary](chapter-10/dictionary-10.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 10 Quiz](chapter-10/quiz-10.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
