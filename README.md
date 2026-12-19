@@ -452,6 +452,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 6 Quiz](chapter-06/quiz-06.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 7: Midterm I and Exponential Distributions
+
+### Lesson 101 — [The Exponential Clock](chapter-07/page-101-exponential-clock.pdf)
+Exponential clock, rate parameter, coefficient of variation.
+[Word problems](chapter-07/page-101-exponential-clock-problems.pdf) · [Answers](chapter-07/page-101-exponential-clock-answers.pdf)
+
+### Lesson 102 — [Scaling the Clock](chapter-07/page-102-scaling-clock.pdf)
+Exponential scaling, change of units, reciprocal mean.
+[Word problems](chapter-07/page-102-scaling-clock-problems.pdf) · [Answers](chapter-07/page-102-scaling-clock-answers.pdf)
+
+### Lesson 103 — [Memoryless, Proved](chapter-07/page-103-memoryless-proved.pdf)
+Memoryless property proved; the memoryless characterization.
+[Word problems](chapter-07/page-103-memoryless-proved-problems.pdf) · [Answers](chapter-07/page-103-memoryless-proved-answers.pdf)
+
+### Lesson 104 — [The Geometric Twin](chapter-07/page-104-geometric-twin.pdf)
+Geometric distribution, discrete memoryless, exponential limit.
+[Word problems](chapter-07/page-104-geometric-twin-problems.pdf) · [Answers](chapter-07/page-104-geometric-twin-answers.pdf)
+
+### Lesson 105 — [The Hazard Rate](chapter-07/page-105-hazard-rate.pdf)
+Hazard rate, constant hazard, aging.
+[Word problems](chapter-07/page-105-hazard-rate-problems.pdf) · [Answers](chapter-07/page-105-hazard-rate-answers.pdf)
+
+### Lesson 106 — [Residual Life](chapter-07/page-106-residual-life.pdf)
+Residual life and the fresh-start mean.
+[Word problems](chapter-07/page-106-residual-life-problems.pdf) · [Answers](chapter-07/page-106-residual-life-answers.pdf)
+
+### Lesson 107 — [Conditioning on a Window](chapter-07/page-107-conditioning-window.pdf)
+Truncated exponential and conditional density.
+[Word problems](chapter-07/page-107-conditioning-window-problems.pdf) · [Answers](chapter-07/page-107-conditioning-window-answers.pdf)
+
+### Lesson 108 — [Median and Quantiles](chapter-07/page-108-median-quantiles.pdf)
+Quantiles, median waiting time, half-life.
+[Word problems](chapter-07/page-108-median-quantiles-problems.pdf) · [Answers](chapter-07/page-108-median-quantiles-answers.pdf)
+
+### Lesson 109 — [The Minimum of Clocks](chapter-07/page-109-minimum-clocks.pdf)
+Competing exponentials; the minimum has the summed rate.
+[Word problems](chapter-07/page-109-minimum-clocks-problems.pdf) · [Answers](chapter-07/page-109-minimum-clocks-answers.pdf)
+
+### Lesson 110 — [Which Clock Rings First](chapter-07/page-110-which-clock-first.pdf)
+Race probabilities and the odds form.
+[Word problems](chapter-07/page-110-which-clock-first-problems.pdf) · [Answers](chapter-07/page-110-which-clock-first-answers.pdf)
+
+### Lesson 111 — [The Losers Forget](chapter-07/page-111-losers-forget.pdf)
+Restart property; independence of minimum and winner.
+[Word problems](chapter-07/page-111-losers-forget-problems.pdf) · [Answers](chapter-07/page-111-losers-forget-answers.pdf)
+
+### Lesson 112 — [Races with Many Clocks](chapter-07/page-112-many-clocks.pdf)
+Total rate, sequential races, finishing order.
+[Word problems](chapter-07/page-112-many-clocks-problems.pdf) · [Answers](chapter-07/page-112-many-clocks-answers.pdf)
+
+### Lesson 113 — [Two Stages in Series](chapter-07/page-113-two-stages.pdf)
+Convolution; the two-stage Erlang distribution.
+[Word problems](chapter-07/page-113-two-stages-problems.pdf) · [Answers](chapter-07/page-113-two-stages-answers.pdf)
+
+### Lesson 114 — [The Erlang Distribution](chapter-07/page-114-erlang.pdf)
+Shape parameter, stages, coefficient of variation $1/\sqrt{k}$.
+[Word problems](chapter-07/page-114-erlang-problems.pdf) · [Answers](chapter-07/page-114-erlang-answers.pdf)
+
+### Lesson 115 — [Different Rates in Series](chapter-07/page-115-different-rates.pdf)
+Hypoexponential and phase-type distributions.
+[Word problems](chapter-07/page-115-different-rates-problems.pdf) · [Answers](chapter-07/page-115-different-rates-answers.pdf)
+
+### Lesson 116 — [Counts and Clocks](chapter-07/page-116-counts-and-clocks.pdf)
+Arrival times and the count–waiting duality.
+[Word problems](chapter-07/page-116-counts-and-clocks-problems.pdf) · [Answers](chapter-07/page-116-counts-and-clocks-answers.pdf)
+
+### Lesson 117 — [Midterm: Conditioning Under Pressure](chapter-07/page-117-midterm-conditioning.pdf)
+Mixture of clocks, posterior updating, decreasing hazard.
+[Word problems](chapter-07/page-117-midterm-conditioning-problems.pdf) · [Answers](chapter-07/page-117-midterm-conditioning-answers.pdf)
+
+### Lesson 118 — [Midterm: Chains Meet Clocks](chapter-07/page-118-midterm-chains-clocks.pdf)
+Holding times; visit fraction vs time fraction.
+[Word problems](chapter-07/page-118-midterm-chains-clocks-problems.pdf) · [Answers](chapter-07/page-118-midterm-chains-clocks-answers.pdf)
+
+### Lesson 119 — [Midterm: Choosing the Tool](chapter-07/page-119-midterm-choosing-tool.pdf)
+Tool selection, condition checking, exam traps.
+[Word problems](chapter-07/page-119-midterm-choosing-tool-problems.pdf) · [Answers](chapter-07/page-119-midterm-choosing-tool-answers.pdf)
+
+### Lesson 120 — [Synthesis: The Exponential Clock](chapter-07/page-120-synthesis-exponential.pdf)
+Competing events, restart, and the long-run reading.
+[Word problems](chapter-07/page-120-synthesis-exponential-problems.pdf) · [Answers](chapter-07/page-120-synthesis-exponential-answers.pdf)
+
+### [Chapter 7 Dictionary](chapter-07/dictionary-07.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 7 Quiz](chapter-07/quiz-07.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
