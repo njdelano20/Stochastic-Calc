@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. All sixteen chapters are complete, from probability foundations to Brownian motion and synthesis (300 lessons).
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1242,6 +1242,94 @@ Pooling, variability, stability.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 15 Quiz](chapter-15/quiz-15.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 16: Brownian Motion and Synthesis
+
+### Lesson 281 — [Shrinking the Steps: The Scaled Random Walk](chapter-16/page-281-scaled-random-walk.pdf)
+Scaled random walk, scaling limit, square-root-of-time rule.
+[Word problems](chapter-16/page-281-scaled-random-walk-problems.pdf) · [Answers](chapter-16/page-281-scaled-random-walk-answers.pdf)
+
+### Lesson 282 — [Brownian Motion, Defined](chapter-16/page-282-brownian-motion.pdf)
+Brownian motion, sample path, Gaussian increment.
+[Word problems](chapter-16/page-282-brownian-motion-problems.pdf) · [Answers](chapter-16/page-282-brownian-motion-answers.pdf)
+
+### Lesson 283 — [Drift and Volatility](chapter-16/page-283-drift-and-volatility.pdf)
+Drift, volatility, Brownian motion with drift.
+[Word problems](chapter-16/page-283-drift-and-volatility-problems.pdf) · [Answers](chapter-16/page-283-drift-and-volatility-answers.pdf)
+
+### Lesson 284 — [Self-Similarity and Symmetry](chapter-16/page-284-self-similarity.pdf)
+Self-similarity, sign symmetry, time reversal.
+[Word problems](chapter-16/page-284-self-similarity-problems.pdf) · [Answers](chapter-16/page-284-self-similarity-answers.pdf)
+
+### Lesson 285 — [Covariance: The Shared Past](chapter-16/page-285-covariance-min.pdf)
+Covariance function, position correlation, shared increment.
+[Word problems](chapter-16/page-285-covariance-min-problems.pdf) · [Answers](chapter-16/page-285-covariance-min-answers.pdf)
+
+### Lesson 286 — [The Martingale Property](chapter-16/page-286-martingale-property.pdf)
+Martingale, fair game, Markov property.
+[Word problems](chapter-16/page-286-martingale-property-problems.pdf) · [Answers](chapter-16/page-286-martingale-property-answers.pdf)
+
+### Lesson 287 — [Quadratic Variation: Roughness Measured](chapter-16/page-287-quadratic-variation.pdf)
+Quadratic variation, realized variance, nowhere differentiable.
+[Word problems](chapter-16/page-287-quadratic-variation-problems.pdf) · [Answers](chapter-16/page-287-quadratic-variation-answers.pdf)
+
+### Lesson 288 — [The Brownian Bridge](chapter-16/page-288-brownian-bridge.pdf)
+Brownian bridge, pinned process, bridge variance.
+[Word problems](chapter-16/page-288-brownian-bridge-problems.pdf) · [Answers](chapter-16/page-288-brownian-bridge-answers.pdf)
+
+### Lesson 289 — [The Running Maximum and Reflection](chapter-16/page-289-running-maximum.pdf)
+Maximum process, barrier probability, reflection principle.
+[Word problems](chapter-16/page-289-running-maximum-problems.pdf) · [Answers](chapter-16/page-289-running-maximum-answers.pdf)
+
+### Lesson 290 — [First Passage Times](chapter-16/page-290-first-passage.pdf)
+First passage time, inverse Gaussian distribution, median hitting time.
+[Word problems](chapter-16/page-290-first-passage-problems.pdf) · [Answers](chapter-16/page-290-first-passage-answers.pdf)
+
+### Lesson 291 — [Exit Probabilities with Drift](chapter-16/page-291-exit-with-drift.pdf)
+Scale function, two-sided exit probability, ever-hit probability.
+[Word problems](chapter-16/page-291-exit-with-drift-problems.pdf) · [Answers](chapter-16/page-291-exit-with-drift-answers.pdf)
+
+### Lesson 292 — [Drawdowns, Range, and the Arcsine Law](chapter-16/page-292-drawdown-arcsine.pdf)
+Maximum drawdown, path range, arcsine law.
+[Word problems](chapter-16/page-292-drawdown-arcsine-problems.pdf) · [Answers](chapter-16/page-292-drawdown-arcsine-answers.pdf)
+
+### Lesson 293 — [Geometric Brownian Motion](chapter-16/page-293-geometric-brownian-motion.pdf)
+Geometric Brownian motion, log return, lognormal distribution.
+[Word problems](chapter-16/page-293-geometric-brownian-motion-problems.pdf) · [Answers](chapter-16/page-293-geometric-brownian-motion-answers.pdf)
+
+### Lesson 294 — [Volatility Drag: Mean versus Median](chapter-16/page-294-volatility-drag.pdf)
+Volatility drag, typical growth rate, mean--median gap.
+[Word problems](chapter-16/page-294-volatility-drag-problems.pdf) · [Answers](chapter-16/page-294-volatility-drag-answers.pdf)
+
+### Lesson 295 — [Call Options and Black--Scholes](chapter-16/page-295-call-options.pdf)
+Call option, discounted payoff, Black--Scholes formula.
+[Word problems](chapter-16/page-295-call-options-problems.pdf) · [Answers](chapter-16/page-295-call-options-answers.pdf)
+
+### Lesson 296 — [Implied Volatility and Delta Hedging](chapter-16/page-296-implied-volatility.pdf)
+Implied volatility, volatility smile, delta hedging.
+[Word problems](chapter-16/page-296-implied-volatility-problems.pdf) · [Answers](chapter-16/page-296-implied-volatility-answers.pdf)
+
+### Lesson 297 — [Diffusion Limits and Heavy Traffic](chapter-16/page-297-diffusion-limits.pdf)
+Diffusion limit, heavy traffic, reflected Brownian motion.
+[Word problems](chapter-16/page-297-diffusion-limits-problems.pdf) · [Answers](chapter-16/page-297-diffusion-limits-answers.pdf)
+
+### Lesson 298 — [One Process, Many Lenses](chapter-16/page-298-many-lenses.pdf)
+Counting lens, chain lens, diffusion lens.
+[Word problems](chapter-16/page-298-many-lenses-problems.pdf) · [Answers](chapter-16/page-298-many-lenses-answers.pdf)
+
+### Lesson 299 — [Capstone: A Portfolio Through the Course](chapter-16/page-299-capstone-portfolio.pdf)
+Regime occupation, barrier risk, long-run growth.
+[Word problems](chapter-16/page-299-capstone-portfolio-problems.pdf) · [Answers](chapter-16/page-299-capstone-portfolio-answers.pdf)
+
+### Lesson 300 — [Where Stochastic Calculus Goes Next](chapter-16/page-300-ito-calculus.pdf)
+Stochastic differential equation, Itô integral, Itô's lemma.
+[Word problems](chapter-16/page-300-ito-calculus-problems.pdf) · [Answers](chapter-16/page-300-ito-calculus-answers.pdf)
+
+### [Chapter 16 Dictionary](chapter-16/dictionary-16.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 16 Quiz](chapter-16/quiz-16.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
