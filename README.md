@@ -188,6 +188,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 3 Quiz](chapter-03/quiz-03.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 4: Stationary Distributions and Long-Run Behavior
+
+### Lesson 41 — [Many Steps Later](chapter-04/page-41-many-steps.pdf)
+Distribution after many steps, long-run distribution.
+[Word problems](chapter-04/page-41-many-steps-problems.pdf) · [Answers](chapter-04/page-41-many-steps-answers.pdf)
+
+### Lesson 42 — [Forgetting the Start](chapter-04/page-42-forgetting-start.pdf)
+Row difference, initial-state dependence.
+[Word problems](chapter-04/page-42-forgetting-start-problems.pdf) · [Answers](chapter-04/page-42-forgetting-start-answers.pdf)
+
+### Lesson 43 — [When the Start Never Fades](chapter-04/page-43-start-never-fades.pdf)
+Closed set, absorption split.
+[Word problems](chapter-04/page-43-start-never-fades-problems.pdf) · [Answers](chapter-04/page-43-start-never-fades-answers.pdf)
+
+### Lesson 44 — [Oscillation](chapter-04/page-44-oscillation.pdf)
+Oscillation, time average.
+[Word problems](chapter-04/page-44-oscillation-problems.pdf) · [Answers](chapter-04/page-44-oscillation-answers.pdf)
+
+### Lesson 45 — [Reaching and Communicating](chapter-04/page-45-communicating.pdf)
+Accessible, communicate, communicating class.
+[Word problems](chapter-04/page-45-communicating-problems.pdf) · [Answers](chapter-04/page-45-communicating-answers.pdf)
+
+### Lesson 46 — [Irreducible Chains](chapter-04/page-46-irreducible.pdf)
+Irreducible, reducible.
+[Word problems](chapter-04/page-46-irreducible-problems.pdf) · [Answers](chapter-04/page-46-irreducible-answers.pdf)
+
+### Lesson 47 — [Recurrent and Transient](chapter-04/page-47-recurrent-transient.pdf)
+Return probability, recurrent state, transient state.
+[Word problems](chapter-04/page-47-recurrent-transient-problems.pdf) · [Answers](chapter-04/page-47-recurrent-transient-answers.pdf)
+
+### Lesson 48 — [Period and Aperiodicity](chapter-04/page-48-period.pdf)
+Period, aperiodic, periodic.
+[Word problems](chapter-04/page-48-period-problems.pdf) · [Answers](chapter-04/page-48-period-answers.pdf)
+
+### Lesson 49 — [The Balance Equations](chapter-04/page-49-balance-equations.pdf)
+Stationary distribution, balance equations.
+[Word problems](chapter-04/page-49-balance-equations-problems.pdf) · [Answers](chapter-04/page-49-balance-equations-answers.pdf)
+
+### Lesson 50 — [Solving for the Stationary Distribution](chapter-04/page-50-solving-stationary.pdf)
+Redundant equation, normalization closes the system.
+[Word problems](chapter-04/page-50-solving-stationary-problems.pdf) · [Answers](chapter-04/page-50-solving-stationary-answers.pdf)
+
+### Lesson 51 — [Existence and Uniqueness](chapter-04/page-51-existence-uniqueness.pdf)
+Positive recurrent, null recurrent, several closed classes.
+[Word problems](chapter-04/page-51-existence-uniqueness-problems.pdf) · [Answers](chapter-04/page-51-existence-uniqueness-answers.pdf)
+
+### Lesson 52 — [Doubly Stochastic Chains](chapter-04/page-52-doubly-stochastic.pdf)
+Doubly stochastic, uniform stationary distribution.
+[Word problems](chapter-04/page-52-doubly-stochastic-problems.pdf) · [Answers](chapter-04/page-52-doubly-stochastic-answers.pdf)
+
+### Lesson 53 — [The Long-Run Fraction of Time](chapter-04/page-53-long-run-fraction.pdf)
+Long-run fraction of time, ergodic theorem, expected count in N steps.
+[Word problems](chapter-04/page-53-long-run-fraction-problems.pdf) · [Answers](chapter-04/page-53-long-run-fraction-answers.pdf)
+
+### Lesson 54 — [Mean Recurrence Time](chapter-04/page-54-mean-recurrence.pdf)
+Mean recurrence time, the reciprocal rule, first-step check.
+[Word problems](chapter-04/page-54-mean-recurrence-problems.pdf) · [Answers](chapter-04/page-54-mean-recurrence-answers.pdf)
+
+### Lesson 55 — [Convergence to Stationarity](chapter-04/page-55-convergence.pdf)
+Limiting distribution, convergence conditions, geometric error decay.
+[Word problems](chapter-04/page-55-convergence-problems.pdf) · [Answers](chapter-04/page-55-convergence-answers.pdf)
+
+### Lesson 56 — [When Stationary Is Not Limiting](chapter-04/page-56-periodic-counterexample.pdf)
+Stationary without convergence, time averages, aperiodicity as the missing ingredient.
+[Word problems](chapter-04/page-56-periodic-counterexample-problems.pdf) · [Answers](chapter-04/page-56-periodic-counterexample-answers.pdf)
+
+### Lesson 57 — [Long-Run Average Reward](chapter-04/page-57-average-reward.pdf)
+Reward per visit, long-run average reward, total reward over a horizon.
+[Word problems](chapter-04/page-57-average-reward-problems.pdf) · [Answers](chapter-04/page-57-average-reward-answers.pdf)
+
+### Lesson 58 — [Regime Fractions](chapter-04/page-58-regime-fractions.pdf)
+Regime fractions, expected return in stationarity, sensitivity to stickiness.
+[Word problems](chapter-04/page-58-regime-fractions-problems.pdf) · [Answers](chapter-04/page-58-regime-fractions-answers.pdf)
+
+### Lesson 59 — [Long-Run Average Cost](chapter-04/page-59-long-run-costs.pdf)
+Each policy as its own chain, stationary average cost, sticker price versus average cost.
+[Word problems](chapter-04/page-59-long-run-costs-problems.pdf) · [Answers](chapter-04/page-59-long-run-costs-answers.pdf)
+
+### Lesson 60 — [Synthesis: The Whole Long Run](chapter-04/page-60-synthesis-long-run.pdf)
+Classification first, stationary distribution and recurrence, long-run payoff and convergence.
+[Word problems](chapter-04/page-60-synthesis-long-run-problems.pdf) · [Answers](chapter-04/page-60-synthesis-long-run-answers.pdf)
+
+### [Chapter 4 Dictionary](chapter-04/dictionary-04.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 4 Quiz](chapter-04/quiz-04.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
