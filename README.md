@@ -892,6 +892,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 11 Quiz](chapter-11/quiz-11.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 12: Continuous-Time Markov Chains — Long-Run Behavior
+
+### Lesson 201 — [When the Flows Balance](chapter-12/page-201-balance-of-rates.pdf)
+Global balance, rate out equals rate in, stationary distribution revisited.
+[Word problems](chapter-12/page-201-balance-of-rates-problems.pdf) · [Answers](chapter-12/page-201-balance-of-rates-answers.pdf)
+
+### Lesson 202 — [Solving the Stationary Equations](chapter-12/page-202-solving-pi-q.pdf)
+Stationary equations, redundant equation, normalization.
+[Word problems](chapter-12/page-202-solving-pi-q-problems.pdf) · [Answers](chapter-12/page-202-solving-pi-q-answers.pdf)
+
+### Lesson 203 — [Limiting Probabilities](chapter-12/page-203-limiting-probabilities.pdf)
+Limiting probability, irreducibility, dependence on the start.
+[Word problems](chapter-12/page-203-limiting-probabilities-problems.pdf) · [Answers](chapter-12/page-203-limiting-probabilities-answers.pdf)
+
+### Lesson 204 — [The Two-State Chain in the Long Run](chapter-12/page-204-two-state-long-run.pdf)
+Two-state stationary distribution, relaxation to balance, forgetting the start.
+[Word problems](chapter-12/page-204-two-state-long-run-problems.pdf) · [Answers](chapter-12/page-204-two-state-long-run-answers.pdf)
+
+### Lesson 205 — [Cut Balance and Product Form](chapter-12/page-205-cut-balance.pdf)
+Cut balance, product form, neighboring levels.
+[Word problems](chapter-12/page-205-cut-balance-problems.pdf) · [Answers](chapter-12/page-205-cut-balance-answers.pdf)
+
+### Lesson 206 — [The Normalizing Constant](chapter-12/page-206-normalizing-constant.pdf)
+Normalizing constant, geometric weights, stability.
+[Word problems](chapter-12/page-206-normalizing-constant-problems.pdf) · [Answers](chapter-12/page-206-normalizing-constant-answers.pdf)
+
+### Lesson 207 — [Immigration and Death in the Long Run](chapter-12/page-207-immigration-death-stationary.pdf)
+Offered load, Poisson stationary law, mean population.
+[Word problems](chapter-12/page-207-immigration-death-stationary-problems.pdf) · [Answers](chapter-12/page-207-immigration-death-stationary-answers.pdf)
+
+### Lesson 208 — [Finite Capacity in the Long Run](chapter-12/page-208-finite-capacity-stationary.pdf)
+Truncated distribution, loss probability, blocking fraction.
+[Word problems](chapter-12/page-208-finite-capacity-stationary-problems.pdf) · [Answers](chapter-12/page-208-finite-capacity-stationary-answers.pdf)
+
+### Lesson 209 — [Visit Fractions of the Jump Chain](chapter-12/page-209-visit-fractions.pdf)
+Visit fraction, embedded chain stationary distribution, jumps versus time.
+[Word problems](chapter-12/page-209-visit-fractions-problems.pdf) · [Answers](chapter-12/page-209-visit-fractions-answers.pdf)
+
+### Lesson 210 — [Holding-Time Weighting](chapter-12/page-210-holding-time-weighting.pdf)
+Holding-time weighting, time fractions, slow states count more.
+[Word problems](chapter-12/page-210-holding-time-weighting-problems.pdf) · [Answers](chapter-12/page-210-holding-time-weighting-answers.pdf)
+
+### Lesson 211 — [Mean Return Time](chapter-12/page-211-mean-return-time.pdf)
+Mean return time, entry rate, cycles.
+[Word problems](chapter-12/page-211-mean-return-time-problems.pdf) · [Answers](chapter-12/page-211-mean-return-time-answers.pdf)
+
+### Lesson 212 — [Occupation Time and Time Averages](chapter-12/page-212-occupation-time.pdf)
+Occupation time, time average, ergodic theorem in continuous time.
+[Word problems](chapter-12/page-212-occupation-time-problems.pdf) · [Answers](chapter-12/page-212-occupation-time-answers.pdf)
+
+### Lesson 213 — [Reversibility in Continuous Time](chapter-12/page-213-ctmc-reversibility.pdf)
+Detailed balance for rates, reversed generator, birth--death reversibility.
+[Word problems](chapter-12/page-213-ctmc-reversibility-problems.pdf) · [Answers](chapter-12/page-213-ctmc-reversibility-answers.pdf)
+
+### Lesson 214 — [Long-Run Reward and Cost Rates](chapter-12/page-214-reward-rates.pdf)
+Reward rate, cost rate, average per unit time.
+[Word problems](chapter-12/page-214-reward-rates-problems.pdf) · [Answers](chapter-12/page-214-reward-rates-answers.pdf)
+
+### Lesson 215 — [Uniformization](chapter-12/page-215-uniformization.pdf)
+Uniformization, uniformized chain, Poisson clock.
+[Word problems](chapter-12/page-215-uniformization-problems.pdf) · [Answers](chapter-12/page-215-uniformization-answers.pdf)
+
+### Lesson 216 — [Lumping States Together](chapter-12/page-216-lumpability.pdf)
+Lumpability, aggregated chain, exact aggregation.
+[Word problems](chapter-12/page-216-lumpability-problems.pdf) · [Answers](chapter-12/page-216-lumpability-answers.pdf)
+
+### Lesson 217 — [The Machine Repair Model](chapter-12/page-217-machine-repair.pdf)
+Machine repair model, finite-source queue, repair crew sizing.
+[Word problems](chapter-12/page-217-machine-repair-problems.pdf) · [Answers](chapter-12/page-217-machine-repair-answers.pdf)
+
+### Lesson 218 — [Regime Occupation Fractions](chapter-12/page-218-regime-occupation.pdf)
+Occupation fraction, regime switching, long-run portfolio mix.
+[Word problems](chapter-12/page-218-regime-occupation-problems.pdf) · [Answers](chapter-12/page-218-regime-occupation-answers.pdf)
+
+### Lesson 219 — [The M/M/1 Queue in Steady State](chapter-12/page-219-queue-steady-state.pdf)
+Geometric stationary law, Little's law, mean sojourn time.
+[Word problems](chapter-12/page-219-queue-steady-state-problems.pdf) · [Answers](chapter-12/page-219-queue-steady-state-answers.pdf)
+
+### Lesson 220 — [Synthesis: Long-Run Behavior in Continuous Time](chapter-12/page-220-synthesis-long-run-ct.pdf)
+Balance equations together, choosing the tool, rates to fractions.
+[Word problems](chapter-12/page-220-synthesis-long-run-ct-problems.pdf) · [Answers](chapter-12/page-220-synthesis-long-run-ct-answers.pdf)
+
+### [Chapter 12 Dictionary](chapter-12/dictionary-12.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 12 Quiz](chapter-12/quiz-12.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
