@@ -628,6 +628,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 8 Quiz](chapter-08/quiz-08.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 9: Advanced Poisson Processes
+
+### Lesson 141 — [A Rate That Changes With Time](chapter-09/page-141-nonhomogeneous-rate.pdf)
+Nonhomogeneous Poisson process, rate function, intensity.
+[Word problems](chapter-09/page-141-nonhomogeneous-rate-problems.pdf) · [Answers](chapter-09/page-141-nonhomogeneous-rate-answers.pdf)
+
+### Lesson 142 — [The Mean Function](chapter-09/page-142-mean-function.pdf)
+Mean function, cumulative intensity, expected count.
+[Word problems](chapter-09/page-142-mean-function-problems.pdf) · [Answers](chapter-09/page-142-mean-function-answers.pdf)
+
+### Lesson 143 — [Where Arrivals Land](chapter-09/page-143-conditional-arrival-density.pdf)
+Conditional arrival density, normalized rate, arrival-time density.
+[Word problems](chapter-09/page-143-conditional-arrival-density-problems.pdf) · [Answers](chapter-09/page-143-conditional-arrival-density-answers.pdf)
+
+### Lesson 144 — [Stretching the Clock](chapter-09/page-144-time-change.pdf)
+Time change, operational time, stretched clock.
+[Word problems](chapter-09/page-144-time-change-problems.pdf) · [Answers](chapter-09/page-144-time-change-answers.pdf)
+
+### Lesson 145 — [Thinning With a Changing Keep Chance](chapter-09/page-145-thinning-varying.pdf)
+Time-dependent thinning, keep probability, thinned rate.
+[Word problems](chapter-09/page-145-thinning-varying-problems.pdf) · [Answers](chapter-09/page-145-thinning-varying-answers.pdf)
+
+### Lesson 146 — [Marks on Events](chapter-09/page-146-marked-process.pdf)
+Marked Poisson process, typed marks, independent marked processes.
+[Word problems](chapter-09/page-146-marked-process-problems.pdf) · [Answers](chapter-09/page-146-marked-process-answers.pdf)
+
+### Lesson 147 — [Random Sizes on Arrivals](chapter-09/page-147-random-marks.pdf)
+Mark distribution, independent marks, marked total.
+[Word problems](chapter-09/page-147-random-marks-problems.pdf) · [Answers](chapter-09/page-147-random-marks-answers.pdf)
+
+### Lesson 148 — [Events That Move](chapter-09/page-148-displacement.pdf)
+Displacement theorem, random shift, displaced process.
+[Word problems](chapter-09/page-148-displacement-problems.pdf) · [Answers](chapter-09/page-148-displacement-answers.pdf)
+
+### Lesson 149 — [Counts in Pieces Given the Total](chapter-09/page-149-counts-subintervals.pdf)
+Multinomial splitting, subinterval counts, conditional joint distribution.
+[Word problems](chapter-09/page-149-counts-subintervals-problems.pdf) · [Answers](chapter-09/page-149-counts-subintervals-answers.pdf)
+
+### Lesson 150 — [Overlapping Windows](chapter-09/page-150-overlapping-counts.pdf)
+Overlapping intervals, shared count, covariance from overlap.
+[Word problems](chapter-09/page-150-overlapping-counts-problems.pdf) · [Answers](chapter-09/page-150-overlapping-counts-answers.pdf)
+
+### Lesson 151 — [Expected Count Given a Later Count](chapter-09/page-151-conditional-expectation-counts.pdf)
+Conditional expectation of a count, proportional expectation, conditional variance.
+[Word problems](chapter-09/page-151-conditional-expectation-counts-problems.pdf) · [Answers](chapter-09/page-151-conditional-expectation-counts-answers.pdf)
+
+### Lesson 152 — [Joint Counts](chapter-09/page-152-joint-counts.pdf)
+Joint distribution of counts, independent pieces, joint probability.
+[Word problems](chapter-09/page-152-joint-counts-problems.pdf) · [Answers](chapter-09/page-152-joint-counts-answers.pdf)
+
+### Lesson 153 — [Spacings Between Arrivals](chapter-09/page-153-spacings.pdf)
+Spacing, spacing distribution, spacing survival.
+[Word problems](chapter-09/page-153-spacings-problems.pdf) · [Answers](chapter-09/page-153-spacings-answers.pdf)
+
+### Lesson 154 — [The Largest Gap](chapter-09/page-154-largest-gap.pdf)
+Largest gap, maximum spacing, expected largest gap.
+[Word problems](chapter-09/page-154-largest-gap-problems.pdf) · [Answers](chapter-09/page-154-largest-gap-answers.pdf)
+
+### Lesson 155 — [Covering the Line](chapter-09/page-155-covering.pdf)
+Covering problem, coverage probability, uncovered fraction.
+[Word problems](chapter-09/page-155-covering-problems.pdf) · [Answers](chapter-09/page-155-covering-answers.pdf)
+
+### Lesson 156 — [Records and Patterns in a Stream](chapter-09/page-156-records-patterns.pdf)
+Record, record probability, pattern wait.
+[Word problems](chapter-09/page-156-records-patterns-problems.pdf) · [Answers](chapter-09/page-156-records-patterns-answers.pdf)
+
+### Lesson 157 — [Seasonal Rates](chapter-09/page-157-seasonal-rates.pdf)
+Seasonal rate, periodic intensity, annual mean count.
+[Word problems](chapter-09/page-157-seasonal-rates-problems.pdf) · [Answers](chapter-09/page-157-seasonal-rates-answers.pdf)
+
+### Lesson 158 — [Intraday Intensity](chapter-09/page-158-intraday-intensity.pdf)
+Intraday intensity, U-shaped rate, volume share.
+[Word problems](chapter-09/page-158-intraday-intensity-problems.pdf) · [Answers](chapter-09/page-158-intraday-intensity-answers.pdf)
+
+### Lesson 159 — [Estimating the Rate From Data](chapter-09/page-159-estimating-rate.pdf)
+Maximum likelihood estimate, likelihood, standard error.
+[Word problems](chapter-09/page-159-estimating-rate-problems.pdf) · [Answers](chapter-09/page-159-estimating-rate-answers.pdf)
+
+### Lesson 160 — [Synthesis: Advanced Poisson Processes](chapter-09/page-160-synthesis-advanced-poisson.pdf)
+Nonhomogeneous counts, thinning, conditioning.
+[Word problems](chapter-09/page-160-synthesis-advanced-poisson-problems.pdf) · [Answers](chapter-09/page-160-synthesis-advanced-poisson-answers.pdf)
+
+### [Chapter 9 Dictionary](chapter-09/dictionary-09.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 9 Quiz](chapter-09/quiz-09.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
