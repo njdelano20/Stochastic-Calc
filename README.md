@@ -1156,6 +1156,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 14 Quiz](chapter-14/quiz-14.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 15: Queueing Theory
+
+### Lesson 261 — [Naming a Queue](chapter-15/page-261-queue-notation.pdf)
+Kendall notation, service discipline, work-conserving.
+[Word problems](chapter-15/page-261-queue-notation-problems.pdf) · [Answers](chapter-15/page-261-queue-notation-answers.pdf)
+
+### Lesson 262 — [Traffic Intensity and Stability](chapter-15/page-262-traffic-and-stability.pdf)
+Utilization, offered load, stability condition.
+[Word problems](chapter-15/page-262-traffic-and-stability-problems.pdf) · [Answers](chapter-15/page-262-traffic-and-stability-answers.pdf)
+
+### Lesson 263 — [Little's Law](chapter-15/page-263-little-law.pdf)
+Little's law, mean number in system, mean number in queue.
+[Word problems](chapter-15/page-263-little-law-problems.pdf) · [Answers](chapter-15/page-263-little-law-answers.pdf)
+
+### Lesson 264 — [Throughput, Queue Length, and Waiting](chapter-15/page-264-queue-performance.pdf)
+Throughput, queue length, mean queue wait.
+[Word problems](chapter-15/page-264-queue-performance-problems.pdf) · [Answers](chapter-15/page-264-queue-performance-answers.pdf)
+
+### Lesson 265 — [The M/M/1 Stationary Distribution](chapter-15/page-265-mm1-stationary.pdf)
+Geometric stationary distribution, empty-system probability, tail probability.
+[Word problems](chapter-15/page-265-mm1-stationary-problems.pdf) · [Answers](chapter-15/page-265-mm1-stationary-answers.pdf)
+
+### Lesson 266 — [M/M/1 Mean Numbers and Times](chapter-15/page-266-mm1-means.pdf)
+Mean number in system, mean queue length, sensitivity near saturation.
+[Word problems](chapter-15/page-266-mm1-means-problems.pdf) · [Answers](chapter-15/page-266-mm1-means-answers.pdf)
+
+### Lesson 267 — [M/M/1 Waiting and Sojourn Times](chapter-15/page-267-mm1-waiting.pdf)
+Sojourn-time distribution, queue-wait distribution, waiting-time tail.
+[Word problems](chapter-15/page-267-mm1-waiting-problems.pdf) · [Answers](chapter-15/page-267-mm1-waiting-answers.pdf)
+
+### Lesson 268 — [Busy Periods and Idle Periods](chapter-15/page-268-busy-period.pdf)
+Busy period, idle period, customers per busy period.
+[Word problems](chapter-15/page-268-busy-period-problems.pdf) · [Answers](chapter-15/page-268-busy-period-answers.pdf)
+
+### Lesson 269 — [Many Servers: The M/M/c Queue](chapter-15/page-269-mmc-queue.pdf)
+Multi-server queue, Erlang C formula, delay probability.
+[Word problems](chapter-15/page-269-mmc-queue-problems.pdf) · [Answers](chapter-15/page-269-mmc-queue-answers.pdf)
+
+### Lesson 270 — [Loss Systems and Erlang B](chapter-15/page-270-erlang-b-loss.pdf)
+Loss system, Erlang B formula, carried load.
+[Word problems](chapter-15/page-270-erlang-b-loss-problems.pdf) · [Answers](chapter-15/page-270-erlang-b-loss-answers.pdf)
+
+### Lesson 271 — [Finite Capacity and Blocking](chapter-15/page-271-finite-capacity.pdf)
+Finite-capacity queue, effective arrival rate, admitted-job waiting.
+[Word problems](chapter-15/page-271-finite-capacity-problems.pdf) · [Answers](chapter-15/page-271-finite-capacity-answers.pdf)
+
+### Lesson 272 — [Staffing to a Service Level](chapter-15/page-272-staffing-servers.pdf)
+Service level, staffing level, square-root staffing.
+[Word problems](chapter-15/page-272-staffing-servers-problems.pdf) · [Answers](chapter-15/page-272-staffing-servers-answers.pdf)
+
+### Lesson 273 — [General Service: Pollaczek--Khinchine](chapter-15/page-273-mg1-pk.pdf)
+Pollaczek--Khinchine formula, residual service time, mean residual life.
+[Word problems](chapter-15/page-273-mg1-pk-problems.pdf) · [Answers](chapter-15/page-273-mg1-pk-answers.pdf)
+
+### Lesson 274 — [The Variability Penalty](chapter-15/page-274-variability-penalty.pdf)
+Squared coefficient of variation, variability penalty, deterministic service.
+[Word problems](chapter-15/page-274-variability-penalty-problems.pdf) · [Answers](chapter-15/page-274-variability-penalty-answers.pdf)
+
+### Lesson 275 — [Kingman's Approximation for G/G/1](chapter-15/page-275-kingman-approximation.pdf)
+Kingman approximation, arrival variability, service variability.
+[Word problems](chapter-15/page-275-kingman-approximation-problems.pdf) · [Answers](chapter-15/page-275-kingman-approximation-answers.pdf)
+
+### Lesson 276 — [PASTA: Arrivals See Time Averages](chapter-15/page-276-pasta.pdf)
+PASTA property, arrival-point distribution, time-average distribution.
+[Word problems](chapter-15/page-276-pasta-problems.pdf) · [Answers](chapter-15/page-276-pasta-answers.pdf)
+
+### Lesson 277 — [Jackson Networks and Traffic Equations](chapter-15/page-277-jackson-network.pdf)
+Jackson network, traffic equations, routing probability.
+[Word problems](chapter-15/page-277-jackson-network-problems.pdf) · [Answers](chapter-15/page-277-jackson-network-answers.pdf)
+
+### Lesson 278 — [Product Form in Networks](chapter-15/page-278-product-form-network.pdf)
+Product-form distribution, node-by-node means, network sojourn time.
+[Word problems](chapter-15/page-278-product-form-network-problems.pdf) · [Answers](chapter-15/page-278-product-form-network-answers.pdf)
+
+### Lesson 279 — [Priority Queues](chapter-15/page-279-priority-queues.pdf)
+Priority queue, nonpreemptive priority, preemptive priority.
+[Word problems](chapter-15/page-279-priority-queues-problems.pdf) · [Answers](chapter-15/page-279-priority-queues-answers.pdf)
+
+### Lesson 280 — [Synthesis: Queueing Theory](chapter-15/page-280-synthesis-queueing.pdf)
+Pooling, variability, stability.
+[Word problems](chapter-15/page-280-synthesis-queueing-problems.pdf) · [Answers](chapter-15/page-280-synthesis-queueing-answers.pdf)
+
+### [Chapter 15 Dictionary](chapter-15/dictionary-15.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 15 Quiz](chapter-15/quiz-15.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
