@@ -276,6 +276,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 4 Quiz](chapter-04/quiz-04.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 5: Random Walks and Absorption
+
+### Lesson 61 — [The Simple Random Walk](chapter-05/page-61-random-walk.pdf)
+Random walk, step, position as a sum of steps, mean and variance after n steps.
+[Word problems](chapter-05/page-61-random-walk-problems.pdf) · [Answers](chapter-05/page-61-random-walk-answers.pdf)
+
+### Lesson 62 — [Where the Walk Can Be](chapter-05/page-62-walk-distribution.pdf)
+Parity, the distribution of position from the binomial, reachable positions.
+[Word problems](chapter-05/page-62-walk-distribution-problems.pdf) · [Answers](chapter-05/page-62-walk-distribution-answers.pdf)
+
+### Lesson 63 — [The Reflection Principle](chapter-05/page-63-reflection-principle.pdf)
+Running maximum, reflection, the probability of ever reaching a level.
+[Word problems](chapter-05/page-63-reflection-principle-problems.pdf) · [Answers](chapter-05/page-63-reflection-principle-answers.pdf)
+
+### Lesson 64 — [How Far the Walk Wanders](chapter-05/page-64-walk-scaling.pdf)
+Diffusive scaling, typical displacement, the central limit approximation.
+[Word problems](chapter-05/page-64-walk-scaling-problems.pdf) · [Answers](chapter-05/page-64-walk-scaling-answers.pdf)
+
+### Lesson 65 — [Gambler's Ruin: The Setup](chapter-05/page-65-ruin-setup.pdf)
+Gambler's ruin, ruin probability, first-step equations with two barriers.
+[Word problems](chapter-05/page-65-ruin-setup-problems.pdf) · [Answers](chapter-05/page-65-ruin-setup-answers.pdf)
+
+### Lesson 66 — [The Fair Game](chapter-05/page-66-ruin-fair.pdf)
+The fair ruin formula: success probability equals the fraction of the way to the target.
+[Word problems](chapter-05/page-66-ruin-fair-problems.pdf) · [Answers](chapter-05/page-66-ruin-fair-answers.pdf)
+
+### Lesson 67 — [The Biased Game](chapter-05/page-67-ruin-biased.pdf)
+Step odds, the biased ruin formula, how an edge compounds.
+[Word problems](chapter-05/page-67-ruin-biased-problems.pdf) · [Answers](chapter-05/page-67-ruin-biased-answers.pdf)
+
+### Lesson 68 — [How Long the Game Lasts](chapter-05/page-68-ruin-duration.pdf)
+Expected duration of the ruin game, fair and biased.
+[Word problems](chapter-05/page-68-ruin-duration-problems.pdf) · [Answers](chapter-05/page-68-ruin-duration-answers.pdf)
+
+### Lesson 69 — [Absorbing Chains in Canonical Form](chapter-05/page-69-canonical-form.pdf)
+Canonical form, the transient block Q and the absorption block R.
+[Word problems](chapter-05/page-69-canonical-form-problems.pdf) · [Answers](chapter-05/page-69-canonical-form-answers.pdf)
+
+### Lesson 70 — [The Fundamental Matrix](chapter-05/page-70-fundamental-matrix.pdf)
+Fundamental matrix, expected visits to transient states.
+[Word problems](chapter-05/page-70-fundamental-matrix-problems.pdf) · [Answers](chapter-05/page-70-fundamental-matrix-answers.pdf)
+
+### Lesson 71 — [Absorption Probabilities](chapter-05/page-71-absorption-probabilities.pdf)
+Absorption probability, B = NR.
+[Word problems](chapter-05/page-71-absorption-probabilities-problems.pdf) · [Answers](chapter-05/page-71-absorption-probabilities-answers.pdf)
+
+### Lesson 72 — [Time to Absorption](chapter-05/page-72-time-to-absorption.pdf)
+Time to absorption, expected steps before absorption.
+[Word problems](chapter-05/page-72-time-to-absorption-problems.pdf) · [Answers](chapter-05/page-72-time-to-absorption-answers.pdf)
+
+### Lesson 73 — [Birth--Death Chains](chapter-05/page-73-birth-death.pdf)
+Birth--death chain, birth and death probabilities, product weights.
+[Word problems](chapter-05/page-73-birth-death-problems.pdf) · [Answers](chapter-05/page-73-birth-death-answers.pdf)
+
+### Lesson 74 — [Expected Hitting Times](chapter-05/page-74-hitting-times.pdf)
+Hitting time, expected absorption times from first-step equations.
+[Word problems](chapter-05/page-74-hitting-times-problems.pdf) · [Answers](chapter-05/page-74-hitting-times-answers.pdf)
+
+### Lesson 75 — [Barriers and Overshoot](chapter-05/page-75-barriers-overshoot.pdf)
+Barrier, overshoot, unequal step sizes.
+[Word problems](chapter-05/page-75-barriers-overshoot-problems.pdf) · [Answers](chapter-05/page-75-barriers-overshoot-answers.pdf)
+
+### Lesson 76 — [One Barrier, Infinite Bankroll](chapter-05/page-76-infinite-bankroll.pdf)
+Ever-hit probability, ruin against an infinite bankroll.
+[Word problems](chapter-05/page-76-infinite-bankroll-problems.pdf) · [Answers](chapter-05/page-76-infinite-bankroll-answers.pdf)
+
+### Lesson 77 — [Bankroll and Risk of Ruin](chapter-05/page-77-bankroll-risk.pdf)
+Bankroll, risk of ruin, stake size against survival.
+[Word problems](chapter-05/page-77-bankroll-risk-problems.pdf) · [Answers](chapter-05/page-77-bankroll-risk-answers.pdf)
+
+### Lesson 78 — [Target Before Stop](chapter-05/page-78-target-stop.pdf)
+Price barrier, target before stop, expected time to either barrier.
+[Word problems](chapter-05/page-78-target-stop-problems.pdf) · [Answers](chapter-05/page-78-target-stop-answers.pdf)
+
+### Lesson 79 — [Time in Transient States](chapter-05/page-79-transient-time.pdf)
+Expected total reward, rewards collected before absorption.
+[Word problems](chapter-05/page-79-transient-time-problems.pdf) · [Answers](chapter-05/page-79-transient-time-answers.pdf)
+
+### Lesson 80 — [Synthesis: Walks and Absorption](chapter-05/page-80-synthesis-absorption.pdf)
+First-step equations, ruin formulas, and the fundamental matrix, chosen by structure.
+[Word problems](chapter-05/page-80-synthesis-absorption-problems.pdf) · [Answers](chapter-05/page-80-synthesis-absorption-answers.pdf)
+
+### [Chapter 5 Dictionary](chapter-05/dictionary-05.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 5 Quiz](chapter-05/quiz-05.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
