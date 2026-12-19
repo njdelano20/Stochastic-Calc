@@ -100,25 +100,101 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 2 Quiz](chapter-02/quiz-02.pdf)
 Twelve fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 3: First-Step Analysis and Markov Chains
+
+### Lesson 21 — [Independent Rounds and Paths](chapter-03/page-21-independent-rounds.pdf)
+Outcome path, probability tree, multiplying along a path.
+[Word problems](chapter-03/page-21-independent-rounds-problems.pdf) · [Answers](chapter-03/page-21-independent-rounds-answers.pdf)
+
+### Lesson 22 — [Dependent Rounds](chapter-03/page-22-dependent-rounds.pdf)
+Branch probabilities, total probability over paths, flipping a conditional.
+[Word problems](chapter-03/page-22-dependent-rounds-problems.pdf) · [Answers](chapter-03/page-22-dependent-rounds-answers.pdf)
+
+### Lesson 23 — [Three-Round Paths](chapter-03/page-23-three-round-paths.pdf)
+The Markov assumption, three-step path probability, splitting on the middle step.
+[Word problems](chapter-03/page-23-three-round-paths-problems.pdf) · [Answers](chapter-03/page-23-three-round-paths-answers.pdf)
+
+### Lesson 24 — [Expected Payoff Given the State](chapter-03/page-24-expected-payoff-state.pdf)
+Conditional expectation, state-dependent reward, expected payoff.
+[Word problems](chapter-03/page-24-expected-payoff-state-problems.pdf) · [Answers](chapter-03/page-24-expected-payoff-state-answers.pdf)
+
+### Lesson 25 — [First-Step Analysis](chapter-03/page-25-first-step-analysis.pdf)
+Waiting time, first-step analysis, the first-step equation.
+[Word problems](chapter-03/page-25-first-step-analysis-problems.pdf) · [Answers](chapter-03/page-25-first-step-analysis-answers.pdf)
+
+### Lesson 26 — [Waiting for Two Heads](chapter-03/page-26-waiting-two-heads.pdf)
+Pattern state, expected remaining time, a system of first-step equations.
+[Word problems](chapter-03/page-26-waiting-two-heads-problems.pdf) · [Answers](chapter-03/page-26-waiting-two-heads-answers.pdf)
+
+### Lesson 27 — [Waiting for HT](chapter-03/page-27-waiting-ht.pdf)
+Useful suffix, progress and fallback, comparing pattern waits.
+[Word problems](chapter-03/page-27-waiting-ht-problems.pdf) · [Answers](chapter-03/page-27-waiting-ht-answers.pdf)
+
+### Lesson 28 — [Waiting for HTH](chapter-03/page-28-waiting-hth.pdf)
+Suffix states, absorbing state, a three-equation system.
+[Word problems](chapter-03/page-28-waiting-hth-problems.pdf) · [Answers](chapter-03/page-28-waiting-hth-answers.pdf)
+
+### Lesson 29 — [States and Transition Matrices](chapter-03/page-29-states-transitions.pdf)
+Stochastic process, state space, transition probability, transition matrix.
+[Word problems](chapter-03/page-29-states-transitions-problems.pdf) · [Answers](chapter-03/page-29-states-transitions-answers.pdf)
+
+### Lesson 30 — [The Weather Chain](chapter-03/page-30-weather-chain.pdf)
+Transition diagram, self-loop, path probability from the matrix.
+[Word problems](chapter-03/page-30-weather-chain-problems.pdf) · [Answers](chapter-03/page-30-weather-chain-answers.pdf)
+
+### Lesson 31 — [What Belongs in a State](chapter-03/page-31-state-information.pdf)
+Markov property, enlarged state.
+[Word problems](chapter-03/page-31-state-information-problems.pdf) · [Answers](chapter-03/page-31-state-information-answers.pdf)
+
+### Lesson 32 — [Testing the Markov Assumption](chapter-03/page-32-markov-test.pdf)
+History dependence, the required equality, enlarging the state.
+[Word problems](chapter-03/page-32-markov-test-problems.pdf) · [Answers](chapter-03/page-32-markov-test-answers.pdf)
+
+### Lesson 33 — [Two-Step Transitions](chapter-03/page-33-two-step-transitions.pdf)
+Two-step transition probability, summing over the intermediate state, the matrix square.
+[Word problems](chapter-03/page-33-two-step-transitions-problems.pdf) · [Answers](chapter-03/page-33-two-step-transitions-answers.pdf)
+
+### Lesson 34 — [Propagating a Distribution](chapter-03/page-34-propagating-distribution.pdf)
+Distribution vector, one-step propagation, the two-step distribution.
+[Word problems](chapter-03/page-34-propagating-distribution-problems.pdf) · [Answers](chapter-03/page-34-propagating-distribution-answers.pdf)
+
+### Lesson 35 — [Three-Step Transitions](chapter-03/page-35-three-step-transitions.pdf)
+Matrix multiplication as path sums, time-homogeneous, three-step probabilities.
+[Word problems](chapter-03/page-35-three-step-transitions-problems.pdf) · [Answers](chapter-03/page-35-three-step-transitions-answers.pdf)
+
+### Lesson 36 — [Chapman–Kolmogorov](chapter-03/page-36-chapman-kolmogorov.pdf)
+Chapman–Kolmogorov equation, valid transition matrix, three-state chains.
+[Word problems](chapter-03/page-36-chapman-kolmogorov-problems.pdf) · [Answers](chapter-03/page-36-chapman-kolmogorov-answers.pdf)
+
+### Lesson 37 — [Expected Payoffs from a State](chapter-03/page-37-expected-payoffs.pdf)
+Expected reward, expected total over two days, linearity without independence.
+[Word problems](chapter-03/page-37-expected-payoffs-problems.pdf) · [Answers](chapter-03/page-37-expected-payoffs-answers.pdf)
+
+### Lesson 38 — [Revenue and Variance](chapter-03/page-38-revenue-variance.pdf)
+Conditional variance, second moment, expected total revenue.
+[Word problems](chapter-03/page-38-revenue-variance-problems.pdf) · [Answers](chapter-03/page-38-revenue-variance-answers.pdf)
+
+### Lesson 39 — [Target Before Bankruptcy](chapter-03/page-39-target-bankruptcy.pdf)
+Hitting probability, boundary conditions, expected time to absorption.
+[Word problems](chapter-03/page-39-target-bankruptcy-problems.pdf) · [Answers](chapter-03/page-39-target-bankruptcy-answers.pdf)
+
+### Lesson 40 — [Two-Day Forecast](chapter-03/page-40-two-day-forecast.pdf)
+Total probability, conditioning on day 1, expected total payoff.
+[Word problems](chapter-03/page-40-two-day-forecast-problems.pdf) · [Answers](chapter-03/page-40-two-day-forecast-answers.pdf)
+
+### [Chapter 3 Dictionary](chapter-03/dictionary-03.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 3 Quiz](chapter-03/quiz-03.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
-
-## Chapter projects (Python)
-
-Each chapter ends with a Python project that applies everything in it to real financial data: you write the
-functions, tests grade them, and a notebook runs them. See [python/](python/README.md).
-
-- **Chapter 1: [Market Odds](python/chapter01/market_odds.ipynb).** The actual odds in the market, from 11 years
-  of SPY, VIX and Dow 30 daily data: events, frequencies, counting baskets, conditioning, volatility regimes,
-  Bayes on a crash warning, and whether market days are independent.
-- **Chapter 2: [Loan Book Risk Engine](python/chapter02/loan_book.ipynb).** A risk report for a 500-loan book:
-  default-count laws, expected loss, correlated losses, a recession mixture, the CLT shortcut vs the real tail, and
-  compound Poisson losses, with SPY checks of Poisson arrivals, memorylessness and fat tails.
 
 ## How it works
 
 - The homework problem itself never appears in a lesson. It stays in the weekly homework.
-- Each lesson holds one symbolic sample problem (letters first, no real example) and five distinct word problems, each in a different setting.
+- Each lesson holds one intricate sample problem (a real scenario, the page's formula restated in each part, the work shown in real time) and five intricate word problems, each in a different setting.
 - Every definition and formula is explained in plain language alongside the formal version: what it means, so the symbols never stand alone.
 - Every formula that is introduced is derived, step by step, in numbered steps (1), (2), … with the terms that factor out or cancel crossed out, so you can see each move.
 - Terms are bolded where they are first introduced. Each chapter ends with a dictionary page collecting its terms, and the book ends with a full glossary.
