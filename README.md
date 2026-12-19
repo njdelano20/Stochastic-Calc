@@ -540,6 +540,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 7 Quiz](chapter-07/quiz-07.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 8: Poisson Process Fundamentals
+
+### Lesson 121 — [Counting Events in Time](chapter-08/page-121-counting-events.pdf)
+Counting process, increment, interval count.
+[Word problems](chapter-08/page-121-counting-events-problems.pdf) · [Answers](chapter-08/page-121-counting-events-answers.pdf)
+
+### Lesson 122 — [The Poisson Process Axioms](chapter-08/page-122-poisson-axioms.pdf)
+Independent increments, stationary increments, orderliness.
+[Word problems](chapter-08/page-122-poisson-axioms-problems.pdf) · [Answers](chapter-08/page-122-poisson-axioms-answers.pdf)
+
+### Lesson 123 — [Counts in an Interval](chapter-08/page-123-counts-in-interval.pdf)
+Poisson count, small-interval approximation, binomial limit.
+[Word problems](chapter-08/page-123-counts-in-interval-problems.pdf) · [Answers](chapter-08/page-123-counts-in-interval-answers.pdf)
+
+### Lesson 124 — [How Counts Vary](chapter-08/page-124-count-variation.pdf)
+Mean of a count, variance of a count, covariance of counts.
+[Word problems](chapter-08/page-124-count-variation-problems.pdf) · [Answers](chapter-08/page-124-count-variation-answers.pdf)
+
+### Lesson 125 — [Interarrival Times](chapter-08/page-125-interarrival-times.pdf)
+Interarrival time, exponential gap, mean gap.
+[Word problems](chapter-08/page-125-interarrival-times-problems.pdf) · [Answers](chapter-08/page-125-interarrival-times-answers.pdf)
+
+### Lesson 126 — [Arrival Times](chapter-08/page-126-arrival-times.pdf)
+Arrival time, Erlang arrival, mean arrival time.
+[Word problems](chapter-08/page-126-arrival-times-problems.pdf) · [Answers](chapter-08/page-126-arrival-times-answers.pdf)
+
+### Lesson 127 — [Counts and Waits](chapter-08/page-127-count-waiting-duality.pdf)
+Count--waiting duality, survival reading, CDF reading.
+[Word problems](chapter-08/page-127-count-waiting-duality-problems.pdf) · [Answers](chapter-08/page-127-count-waiting-duality-answers.pdf)
+
+### Lesson 128 — [The Wait From Now](chapter-08/page-128-wait-from-now.pdf)
+Wait from a fixed time, memoryless restart, residual wait.
+[Word problems](chapter-08/page-128-wait-from-now-problems.pdf) · [Answers](chapter-08/page-128-wait-from-now-answers.pdf)
+
+### Lesson 129 — [One Arrival, Uniformly Placed](chapter-08/page-129-one-arrival.pdf)
+Single arrival, uniform position, conditional density.
+[Word problems](chapter-08/page-129-one-arrival-problems.pdf) · [Answers](chapter-08/page-129-one-arrival-answers.pdf)
+
+### Lesson 130 — [Arrivals as Order Statistics](chapter-08/page-130-order-statistics.pdf)
+Order statistics, joint density of arrivals, spacings.
+[Word problems](chapter-08/page-130-order-statistics-problems.pdf) · [Answers](chapter-08/page-130-order-statistics-answers.pdf)
+
+### Lesson 131 — [Expected Arrival Positions](chapter-08/page-131-expected-positions.pdf)
+Expected arrival position, expected spacing, spread of positions.
+[Word problems](chapter-08/page-131-expected-positions-problems.pdf) · [Answers](chapter-08/page-131-expected-positions-answers.pdf)
+
+### Lesson 132 — [The Inspection Paradox](chapter-08/page-132-inspection-paradox.pdf)
+Backward recurrence time, forward recurrence time, inspection paradox.
+[Word problems](chapter-08/page-132-inspection-paradox-problems.pdf) · [Answers](chapter-08/page-132-inspection-paradox-answers.pdf)
+
+### Lesson 133 — [Splitting a Poisson Process](chapter-08/page-133-splitting-process.pdf)
+Splitting, kept process, discarded process.
+[Word problems](chapter-08/page-133-splitting-process-problems.pdf) · [Answers](chapter-08/page-133-splitting-process-answers.pdf)
+
+### Lesson 134 — [Merging Poisson Processes](chapter-08/page-134-merging-processes.pdf)
+Superposition, merged rate, first event source.
+[Word problems](chapter-08/page-134-merging-processes-problems.pdf) · [Answers](chapter-08/page-134-merging-processes-answers.pdf)
+
+### Lesson 135 — [Marking Events by Type](chapter-08/page-135-marking-events.pdf)
+Marking, typed processes, independence of types.
+[Word problems](chapter-08/page-135-marking-events-problems.pdf) · [Answers](chapter-08/page-135-marking-events-answers.pdf)
+
+### Lesson 136 — [Racing Processes](chapter-08/page-136-racing-processes.pdf)
+Process race, next-event type, events given the total.
+[Word problems](chapter-08/page-136-racing-processes-problems.pdf) · [Answers](chapter-08/page-136-racing-processes-answers.pdf)
+
+### Lesson 137 — [Event Risk Over a Horizon](chapter-08/page-137-horizon-risk.pdf)
+No-event survival, horizon risk, median wait.
+[Word problems](chapter-08/page-137-horizon-risk-problems.pdf) · [Answers](chapter-08/page-137-horizon-risk-answers.pdf)
+
+### Lesson 138 — [Counts Given Counts](chapter-08/page-138-conditional-counts.pdf)
+Conditional count, binomial splitting, conditional expectation.
+[Word problems](chapter-08/page-138-conditional-counts-problems.pdf) · [Answers](chapter-08/page-138-conditional-counts-answers.pdf)
+
+### Lesson 139 — [Random Sums and Wald's Equation](chapter-08/page-139-random-sums.pdf)
+Random sum, Wald's equation, compound total.
+[Word problems](chapter-08/page-139-random-sums-problems.pdf) · [Answers](chapter-08/page-139-random-sums-answers.pdf)
+
+### Lesson 140 — [Synthesis: The Poisson Process](chapter-08/page-140-synthesis-poisson-process.pdf)
+Counts, conditioning, splitting.
+[Word problems](chapter-08/page-140-synthesis-poisson-process-problems.pdf) · [Answers](chapter-08/page-140-synthesis-poisson-process-answers.pdf)
+
+### [Chapter 8 Dictionary](chapter-08/dictionary-08.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 8 Quiz](chapter-08/quiz-08.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
