@@ -980,6 +980,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 12 Quiz](chapter-12/quiz-12.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 13: Midterm II and Renewal Processes
+
+### Lesson 221 — [Renewals: Starting Over](chapter-13/page-221-renewal-process.pdf)
+Renewal process, renewal epochs, interarrival distribution.
+[Word problems](chapter-13/page-221-renewal-process-problems.pdf) · [Answers](chapter-13/page-221-renewal-process-answers.pdf)
+
+### Lesson 222 — [Counting Renewals](chapter-13/page-222-counting-renewals.pdf)
+Renewal counting process, count--waiting duality, distribution of the count.
+[Word problems](chapter-13/page-222-counting-renewals-problems.pdf) · [Answers](chapter-13/page-222-counting-renewals-answers.pdf)
+
+### Lesson 223 — [The Renewal Function](chapter-13/page-223-renewal-function.pdf)
+Renewal function, expected number of renewals, growth of m(t).
+[Word problems](chapter-13/page-223-renewal-function-problems.pdf) · [Answers](chapter-13/page-223-renewal-function-answers.pdf)
+
+### Lesson 224 — [Poisson as a Renewal Process](chapter-13/page-224-poisson-renewal.pdf)
+Memoryless renewals, m(t) = λt, what memorylessness buys.
+[Word problems](chapter-13/page-224-poisson-renewal-problems.pdf) · [Answers](chapter-13/page-224-poisson-renewal-answers.pdf)
+
+### Lesson 225 — [The Renewal Equation](chapter-13/page-225-renewal-equation.pdf)
+Renewal equation, conditioning on the first arrival, convolution.
+[Word problems](chapter-13/page-225-renewal-equation-problems.pdf) · [Answers](chapter-13/page-225-renewal-equation-answers.pdf)
+
+### Lesson 226 — [Solving the Renewal Equation](chapter-13/page-226-solving-renewal-equation.pdf)
+Recursion for discrete gaps, uniform interarrivals, checking a candidate.
+[Word problems](chapter-13/page-226-solving-renewal-equation-problems.pdf) · [Answers](chapter-13/page-226-solving-renewal-equation-answers.pdf)
+
+### Lesson 227 — [The Renewal Density](chapter-13/page-227-renewal-density.pdf)
+Renewal density, instantaneous renewal rate, derivative of m(t).
+[Word problems](chapter-13/page-227-renewal-density-problems.pdf) · [Answers](chapter-13/page-227-renewal-density-answers.pdf)
+
+### Lesson 228 — [Delayed Renewals](chapter-13/page-228-delayed-renewal.pdf)
+Delayed renewal process, first-arrival conditioning, equilibrium delay preview.
+[Word problems](chapter-13/page-228-delayed-renewal-problems.pdf) · [Answers](chapter-13/page-228-delayed-renewal-answers.pdf)
+
+### Lesson 229 — [The Elementary Renewal Theorem](chapter-13/page-229-elementary-renewal-theorem.pdf)
+Elementary renewal theorem, renewal rate, long-run average.
+[Word problems](chapter-13/page-229-elementary-renewal-theorem-problems.pdf) · [Answers](chapter-13/page-229-elementary-renewal-theorem-answers.pdf)
+
+### Lesson 230 — [The Strong Law for Renewals](chapter-13/page-230-strong-law-renewals.pdf)
+Strong law for renewals, almost sure convergence, long-run frequency.
+[Word problems](chapter-13/page-230-strong-law-renewals-problems.pdf) · [Answers](chapter-13/page-230-strong-law-renewals-answers.pdf)
+
+### Lesson 231 — [A Central Limit Theorem for Renewals](chapter-13/page-231-renewal-clt.pdf)
+Normal approximation for N(t), variance of the count, inverting S_n.
+[Word problems](chapter-13/page-231-renewal-clt-problems.pdf) · [Answers](chapter-13/page-231-renewal-clt-answers.pdf)
+
+### Lesson 232 — [Wald's Equation and the Overshoot](chapter-13/page-232-wald-overshoot.pdf)
+Wald's equation revisited, overshoot, bounding m(t).
+[Word problems](chapter-13/page-232-wald-overshoot-problems.pdf) · [Answers](chapter-13/page-232-wald-overshoot-answers.pdf)
+
+### Lesson 233 — [Age and Residual Life](chapter-13/page-233-age-residual.pdf)
+Age, residual life, the containing interval.
+[Word problems](chapter-13/page-233-age-residual-problems.pdf) · [Answers](chapter-13/page-233-age-residual-answers.pdf)
+
+### Lesson 234 — [The Inspection Paradox in General](chapter-13/page-234-inspection-paradox-general.pdf)
+Length-biased interval, second moment, variable versus deterministic gaps.
+[Word problems](chapter-13/page-234-inspection-paradox-general-problems.pdf) · [Answers](chapter-13/page-234-inspection-paradox-general-answers.pdf)
+
+### Lesson 235 — [The Equilibrium Excess Distribution](chapter-13/page-235-equilibrium-excess.pdf)
+Equilibrium excess distribution, stationary residual life, survival over mean.
+[Word problems](chapter-13/page-235-equilibrium-excess-problems.pdf) · [Answers](chapter-13/page-235-equilibrium-excess-answers.pdf)
+
+### Lesson 236 — [Length-Biased Sampling](chapter-13/page-236-length-biased-sampling.pdf)
+Length-biased sampling, size biasing, waiting-time applications.
+[Word problems](chapter-13/page-236-length-biased-sampling-problems.pdf) · [Answers](chapter-13/page-236-length-biased-sampling-answers.pdf)
+
+### Lesson 237 — [Midterm II: Clocks and Counts](chapter-13/page-237-midterm-clocks-counts.pdf)
+Competing exponentials revisited, Poisson counts, conditioning on the total.
+[Word problems](chapter-13/page-237-midterm-clocks-counts-problems.pdf) · [Answers](chapter-13/page-237-midterm-clocks-counts-answers.pdf)
+
+### Lesson 238 — [Midterm II: Chains in Continuous Time](chapter-13/page-238-midterm-chains-ct.pdf)
+Stationary distribution revisited, holding times, balance equations.
+[Word problems](chapter-13/page-238-midterm-chains-ct-problems.pdf) · [Answers](chapter-13/page-238-midterm-chains-ct-answers.pdf)
+
+### Lesson 239 — [Midterm II: Choosing the Tool](chapter-13/page-239-midterm-tool-choice.pdf)
+Renewal versus Poisson versus chain, exact versus asymptotic, reading the setup.
+[Word problems](chapter-13/page-239-midterm-tool-choice-problems.pdf) · [Answers](chapter-13/page-239-midterm-tool-choice-answers.pdf)
+
+### Lesson 240 — [Synthesis: Renewal Processes](chapter-13/page-240-synthesis-renewal.pdf)
+Renewal equation to limit theorems, age and residual together, rates and fractions.
+[Word problems](chapter-13/page-240-synthesis-renewal-problems.pdf) · [Answers](chapter-13/page-240-synthesis-renewal-answers.pdf)
+
+### [Chapter 13 Dictionary](chapter-13/dictionary-13.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 13 Quiz](chapter-13/quiz-13.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
