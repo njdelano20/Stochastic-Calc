@@ -804,6 +804,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 10 Quiz](chapter-10/quiz-10.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 11: Birth–Death Processes and Kolmogorov Equations
+
+### Lesson 181 — [Births, Deaths, and One Step at a Time](chapter-11/page-181-birth-death-process.pdf)
+Birth--death process, birth rate, death rate.
+[Word problems](chapter-11/page-181-birth-death-process-problems.pdf) · [Answers](chapter-11/page-181-birth-death-process-answers.pdf)
+
+### Lesson 182 — [The Birth--Death Generator](chapter-11/page-182-birth-death-generator.pdf)
+Birth--death generator, neighboring jumps, embedded step probabilities.
+[Word problems](chapter-11/page-182-birth-death-generator-problems.pdf) · [Answers](chapter-11/page-182-birth-death-generator-answers.pdf)
+
+### Lesson 183 — [The Pure Birth Process](chapter-11/page-183-pure-birth.pdf)
+Pure birth process, Yule process, explosion.
+[Word problems](chapter-11/page-183-pure-birth-problems.pdf) · [Answers](chapter-11/page-183-pure-birth-answers.pdf)
+
+### Lesson 184 — [Linear Birth and Death](chapter-11/page-184-linear-birth-death.pdf)
+Linear birth--death process, mean population, extinction probability.
+[Word problems](chapter-11/page-184-linear-birth-death-problems.pdf) · [Answers](chapter-11/page-184-linear-birth-death-answers.pdf)
+
+### Lesson 185 — [The Kolmogorov Forward Equations](chapter-11/page-185-forward-equations.pdf)
+Kolmogorov forward equations, probability flow, rate of change.
+[Word problems](chapter-11/page-185-forward-equations-problems.pdf) · [Answers](chapter-11/page-185-forward-equations-answers.pdf)
+
+### Lesson 186 — [Solving the Forward Equations](chapter-11/page-186-solving-forward.pdf)
+Integrating factor, relaxation to balance, initial condition.
+[Word problems](chapter-11/page-186-solving-forward-problems.pdf) · [Answers](chapter-11/page-186-solving-forward-answers.pdf)
+
+### Lesson 187 — [Probability Is Conserved](chapter-11/page-187-conservation-probability.pdf)
+Conservation of probability, row sums at work, inflow and outflow.
+[Word problems](chapter-11/page-187-conservation-probability-problems.pdf) · [Answers](chapter-11/page-187-conservation-probability-answers.pdf)
+
+### Lesson 188 — [Forward Equations for Birth and Death](chapter-11/page-188-forward-birth-death.pdf)
+Level probabilities, boundary at zero, small-time behavior.
+[Word problems](chapter-11/page-188-forward-birth-death-problems.pdf) · [Answers](chapter-11/page-188-forward-birth-death-answers.pdf)
+
+### Lesson 189 — [The Kolmogorov Backward Equations](chapter-11/page-189-backward-equations.pdf)
+Kolmogorov backward equations, first jump, conditioning on the first interval.
+[Word problems](chapter-11/page-189-backward-equations-problems.pdf) · [Answers](chapter-11/page-189-backward-equations-answers.pdf)
+
+### Lesson 190 — [Hitting Probabilities from the Backward Equations](chapter-11/page-190-backward-hitting.pdf)
+Hitting probability equations, boundary conditions, rate-weighted average.
+[Word problems](chapter-11/page-190-backward-hitting-problems.pdf) · [Answers](chapter-11/page-190-backward-hitting-answers.pdf)
+
+### Lesson 191 — [Expected Times from the Backward Equations](chapter-11/page-191-backward-times.pdf)
+Mean hitting time equations, holding-time term, solving the system.
+[Word problems](chapter-11/page-191-backward-times-problems.pdf) · [Answers](chapter-11/page-191-backward-times-answers.pdf)
+
+### Lesson 192 — [Forward or Backward?](chapter-11/page-192-forward-or-backward.pdf)
+Choosing the equation, initial versus final condition, many starts one target.
+[Word problems](chapter-11/page-192-forward-or-backward-problems.pdf) · [Answers](chapter-11/page-192-forward-or-backward-answers.pdf)
+
+### Lesson 193 — [Immigration and Death](chapter-11/page-193-immigration-death.pdf)
+Immigration--death process, immigration rate, mean equation.
+[Word problems](chapter-11/page-193-immigration-death-problems.pdf) · [Answers](chapter-11/page-193-immigration-death-answers.pdf)
+
+### Lesson 194 — [The Ehrenfest Urn](chapter-11/page-194-ehrenfest-urn.pdf)
+Ehrenfest urn, mean reversion, binomial balance.
+[Word problems](chapter-11/page-194-ehrenfest-urn-problems.pdf) · [Answers](chapter-11/page-194-ehrenfest-urn-answers.pdf)
+
+### Lesson 195 — [Logistic Population Growth](chapter-11/page-195-logistic-population.pdf)
+Logistic model, carrying capacity, density dependence.
+[Word problems](chapter-11/page-195-logistic-population-problems.pdf) · [Answers](chapter-11/page-195-logistic-population-answers.pdf)
+
+### Lesson 196 — [Finite Capacity and Blocking](chapter-11/page-196-finite-capacity.pdf)
+Finite capacity, blocking, loss probability.
+[Word problems](chapter-11/page-196-finite-capacity-problems.pdf) · [Answers](chapter-11/page-196-finite-capacity-answers.pdf)
+
+### Lesson 197 — [A Queue in Rates](chapter-11/page-197-queue-in-rates.pdf)
+M/M/1 queue, traffic intensity, stability condition.
+[Word problems](chapter-11/page-197-queue-in-rates-problems.pdf) · [Answers](chapter-11/page-197-queue-in-rates-answers.pdf)
+
+### Lesson 198 — [Extinction](chapter-11/page-198-extinction.pdf)
+Extinction time, subcritical, supercritical.
+[Word problems](chapter-11/page-198-extinction-problems.pdf) · [Answers](chapter-11/page-198-extinction-answers.pdf)
+
+### Lesson 199 — [Rating Migration](chapter-11/page-199-rating-migration.pdf)
+Credit-rating migration, neighboring ratings, default as absorption.
+[Word problems](chapter-11/page-199-rating-migration-problems.pdf) · [Answers](chapter-11/page-199-rating-migration-answers.pdf)
+
+### Lesson 200 — [Synthesis: Birth, Death, and the Two Equation Systems](chapter-11/page-200-synthesis-birth-death.pdf)
+Rates to equations, forward and backward together, choosing the tool.
+[Word problems](chapter-11/page-200-synthesis-birth-death-problems.pdf) · [Answers](chapter-11/page-200-synthesis-birth-death-answers.pdf)
+
+### [Chapter 11 Dictionary](chapter-11/dictionary-11.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 11 Quiz](chapter-11/quiz-11.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
