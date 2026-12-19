@@ -1068,6 +1068,94 @@ Every term in this chapter, in the order it first appears, one line each.
 ### [Chapter 13 Quiz](chapter-13/quiz-13.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
+## Chapter 14: Renewal Theorems and Renewal Rewards
+
+### Lesson 241 — [The Key Renewal Theorem](chapter-14/page-241-key-renewal-theorem.pdf)
+Key renewal theorem, renewal equation limit, directly Riemann integrable.
+[Word problems](chapter-14/page-241-key-renewal-theorem-problems.pdf) · [Answers](chapter-14/page-241-key-renewal-theorem-answers.pdf)
+
+### Lesson 242 — [Arithmetic and Nonarithmetic Gaps](chapter-14/page-242-arithmetic-gaps.pdf)
+Arithmetic distribution, span, nonarithmetic distribution.
+[Word problems](chapter-14/page-242-arithmetic-gaps-problems.pdf) · [Answers](chapter-14/page-242-arithmetic-gaps-answers.pdf)
+
+### Lesson 243 — [Blackwell's Theorem](chapter-14/page-243-blackwell-theorem.pdf)
+Blackwell's theorem, window count, expected renewals in a late window.
+[Word problems](chapter-14/page-243-blackwell-theorem-problems.pdf) · [Answers](chapter-14/page-243-blackwell-theorem-answers.pdf)
+
+### Lesson 244 — [When the Renewal Density Settles](chapter-14/page-244-renewal-density-convergence.pdf)
+Convergence of the renewal density, lattice oscillation, smoothing by variability.
+[Word problems](chapter-14/page-244-renewal-density-convergence-problems.pdf) · [Answers](chapter-14/page-244-renewal-density-convergence-answers.pdf)
+
+### Lesson 245 — [Rewards Earned per Cycle](chapter-14/page-245-cycle-rewards.pdf)
+Cycle reward, reward and length together, expected reward per cycle.
+[Word problems](chapter-14/page-245-cycle-rewards-problems.pdf) · [Answers](chapter-14/page-245-cycle-rewards-answers.pdf)
+
+### Lesson 246 — [The Renewal Reward Theorem](chapter-14/page-246-renewal-reward-theorem.pdf)
+Renewal reward theorem, long-run reward rate, cost per unit time.
+[Word problems](chapter-14/page-246-renewal-reward-theorem-problems.pdf) · [Answers](chapter-14/page-246-renewal-reward-theorem-answers.pdf)
+
+### Lesson 247 — [Time Averages versus Cycle Averages](chapter-14/page-247-time-versus-cycle-average.pdf)
+Time average, cycle average, length bias in rewards.
+[Word problems](chapter-14/page-247-time-versus-cycle-average-problems.pdf) · [Answers](chapter-14/page-247-time-versus-cycle-average-answers.pdf)
+
+### Lesson 248 — [Replacement Policies and Cost Rates](chapter-14/page-248-replacement-policies.pdf)
+Age replacement policy, block replacement policy, minimizing the cost rate.
+[Word problems](chapter-14/page-248-replacement-policies-problems.pdf) · [Answers](chapter-14/page-248-replacement-policies-answers.pdf)
+
+### Lesson 249 — [Regenerative Processes](chapter-14/page-249-regenerative-process.pdf)
+Regenerative process, regeneration epoch, iid cycles.
+[Word problems](chapter-14/page-249-regenerative-process-problems.pdf) · [Answers](chapter-14/page-249-regenerative-process-answers.pdf)
+
+### Lesson 250 — [Long-Run Fractions from Cycles](chapter-14/page-250-long-run-fraction-regenerative.pdf)
+Expected time in a set per cycle, long-run fraction, cycle accounting.
+[Word problems](chapter-14/page-250-long-run-fraction-regenerative-problems.pdf) · [Answers](chapter-14/page-250-long-run-fraction-regenerative-answers.pdf)
+
+### Lesson 251 — [Stationary Distributions from Regeneration](chapter-14/page-251-stationary-from-regeneration.pdf)
+Return cycles, stationary probability as a cycle fraction, mean recurrence revisited.
+[Word problems](chapter-14/page-251-stationary-from-regeneration-problems.pdf) · [Answers](chapter-14/page-251-stationary-from-regeneration-answers.pdf)
+
+### Lesson 252 — [Semi-Markov Processes](chapter-14/page-252-semi-markov.pdf)
+Semi-Markov process, embedded chain revisited, holding-time distributions.
+[Word problems](chapter-14/page-252-semi-markov-problems.pdf) · [Answers](chapter-14/page-252-semi-markov-answers.pdf)
+
+### Lesson 253 — [Alternating Renewal Processes](chapter-14/page-253-alternating-renewal.pdf)
+Alternating renewal process, up time, down time.
+[Word problems](chapter-14/page-253-alternating-renewal-problems.pdf) · [Answers](chapter-14/page-253-alternating-renewal-answers.pdf)
+
+### Lesson 254 — [Availability](chapter-14/page-254-availability.pdf)
+Availability, long-run fraction up, downtime per year.
+[Word problems](chapter-14/page-254-availability-problems.pdf) · [Answers](chapter-14/page-254-availability-answers.pdf)
+
+### Lesson 255 — [Inspecting an On/Off System](chapter-14/page-255-random-inspection-availability.pdf)
+Inspection at a random time, residual up time, age in state.
+[Word problems](chapter-14/page-255-random-inspection-availability-problems.pdf) · [Answers](chapter-14/page-255-random-inspection-availability-answers.pdf)
+
+### Lesson 256 — [A Machine That Fails and Is Repaired](chapter-14/page-256-machine-repair-cycles.pdf)
+Failure and repair cycles, profit rate, availability with costs.
+[Word problems](chapter-14/page-256-machine-repair-cycles-problems.pdf) · [Answers](chapter-14/page-256-machine-repair-cycles-answers.pdf)
+
+### Lesson 257 — [Inventory Cycles](chapter-14/page-257-inventory-cycles.pdf)
+Order-up-to policy, reorder cycle, holding and ordering costs.
+[Word problems](chapter-14/page-257-inventory-cycles-problems.pdf) · [Answers](chapter-14/page-257-inventory-cycles-answers.pdf)
+
+### Lesson 258 — [Insurance Surplus Cycles](chapter-14/page-258-insurance-surplus-cycles.pdf)
+Premium income rate, claim cost rate, profit per cycle.
+[Word problems](chapter-14/page-258-insurance-surplus-cycles-problems.pdf) · [Answers](chapter-14/page-258-insurance-surplus-cycles-answers.pdf)
+
+### Lesson 259 — [Portfolio Rebalancing Cycles](chapter-14/page-259-rebalancing-cycles.pdf)
+Rebalancing cycle, transaction cost rate, drift between rebalances.
+[Word problems](chapter-14/page-259-rebalancing-cycles-problems.pdf) · [Answers](chapter-14/page-259-rebalancing-cycles-answers.pdf)
+
+### Lesson 260 — [Synthesis: Renewal Theorems and Rewards](chapter-14/page-260-synthesis-renewal-rewards.pdf)
+Key theorem to reward rate, cycles and fractions, choosing the cycle.
+[Word problems](chapter-14/page-260-synthesis-renewal-rewards-problems.pdf) · [Answers](chapter-14/page-260-synthesis-renewal-rewards-answers.pdf)
+
+### [Chapter 14 Dictionary](chapter-14/dictionary-14.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 14 Quiz](chapter-14/quiz-14.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
 ### [Glossary](glossary.pdf)
 Every term in the book, alphabetical, one line each.
 
