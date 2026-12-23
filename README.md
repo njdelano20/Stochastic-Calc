@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 19, martingales and stopping.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 20, Girsanov and change of measure.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1598,6 +1598,94 @@ Martingale, optional stopping theorem, exponential martingale.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 19 Quiz](chapter-19/quiz-19.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 20: Girsanov and Change of Measure
+
+### Lesson 361 — [Two Probabilities, One World](chapter-20/page-361-two-probabilities.pdf)
+Equivalent measures, null event, absolute continuity.
+[Word problems](chapter-20/page-361-two-probabilities-problems.pdf) · [Answers](chapter-20/page-361-two-probabilities-answers.pdf)
+
+### Lesson 362 — [The Radon--Nikodym Derivative](chapter-20/page-362-radon-nikodym.pdf)
+Radon--Nikodym derivative, density process, reweighting identity.
+[Word problems](chapter-20/page-362-radon-nikodym-problems.pdf) · [Answers](chapter-20/page-362-radon-nikodym-answers.pdf)
+
+### Lesson 363 — [Tilting a Coin](chapter-20/page-363-tilting-a-coin.pdf)
+Exponential tilting, log-odds shift, odds multiplier.
+[Word problems](chapter-20/page-363-tilting-a-coin-problems.pdf) · [Answers](chapter-20/page-363-tilting-a-coin-answers.pdf)
+
+### Lesson 364 — [Updating Path Probabilities](chapter-20/page-364-updating-paths.pdf)
+Path probability, posterior odds, evidence accumulation.
+[Word problems](chapter-20/page-364-updating-paths-problems.pdf) · [Answers](chapter-20/page-364-updating-paths-answers.pdf)
+
+### Lesson 365 — [The Density Martingale](chapter-20/page-365-density-martingale.pdf)
+Density martingale, horizon dependence, consistent reweighting.
+[Word problems](chapter-20/page-365-density-martingale-problems.pdf) · [Answers](chapter-20/page-365-density-martingale-answers.pdf)
+
+### Lesson 366 — [Girsanov's Theorem](chapter-20/page-366-girsanov-theorem.pdf)
+Girsanov theorem, shifted Brownian motion, drift removal.
+[Word problems](chapter-20/page-366-girsanov-theorem-problems.pdf) · [Answers](chapter-20/page-366-girsanov-theorem-answers.pdf)
+
+### Lesson 367 — [Constant Drift, Derived](chapter-20/page-367-constant-drift-derived.pdf)
+Cameron--Martin density, mean-shift identity, noise invariance.
+[Word problems](chapter-20/page-367-constant-drift-derived-problems.pdf) · [Answers](chapter-20/page-367-constant-drift-derived-answers.pdf)
+
+### Lesson 368 — [When the Density Fails](chapter-20/page-368-when-density-fails.pdf)
+Novikov condition, local martingale, strict local martingale.
+[Word problems](chapter-20/page-368-when-density-fails-problems.pdf) · [Answers](chapter-20/page-368-when-density-fails-answers.pdf)
+
+### Lesson 369 — [The Market Price of Risk](chapter-20/page-369-market-price-of-risk.pdf)
+Market price of risk, Sharpe ratio, excess return.
+[Word problems](chapter-20/page-369-market-price-of-risk-problems.pdf) · [Answers](chapter-20/page-369-market-price-of-risk-answers.pdf)
+
+### Lesson 370 — [The Discounted Price under Q](chapter-20/page-370-discounted-price-q.pdf)
+Risk-neutral dynamics, Q-martingale, discounted gains.
+[Word problems](chapter-20/page-370-discounted-price-q-problems.pdf) · [Answers](chapter-20/page-370-discounted-price-q-answers.pdf)
+
+### Lesson 371 — [Why the Drift Disappears](chapter-20/page-371-why-mu-disappears.pdf)
+Physical measure, pricing measure, volatility invariance.
+[Word problems](chapter-20/page-371-why-mu-disappears-problems.pdf) · [Answers](chapter-20/page-371-why-mu-disappears-answers.pdf)
+
+### Lesson 372 — [Two Assets, One Brownian Motion](chapter-20/page-372-two-assets-one-brownian.pdf)
+Common market price of risk, no-arbitrage drift restriction, relative pricing.
+[Word problems](chapter-20/page-372-two-assets-one-brownian-problems.pdf) · [Answers](chapter-20/page-372-two-assets-one-brownian-answers.pdf)
+
+### Lesson 373 — [The Risk-Neutral Pricing Formula](chapter-20/page-373-pricing-formula.pdf)
+Risk-neutral pricing formula, discounted expectation, pricing function.
+[Word problems](chapter-20/page-373-pricing-formula-problems.pdf) · [Answers](chapter-20/page-373-pricing-formula-answers.pdf)
+
+### Lesson 374 — [Forward Prices](chapter-20/page-374-forward-prices.pdf)
+Forward contract, forward price, cost of carry.
+[Word problems](chapter-20/page-374-forward-prices-problems.pdf) · [Answers](chapter-20/page-374-forward-prices-answers.pdf)
+
+### Lesson 375 — [Put--Call Parity](chapter-20/page-375-put-call-parity.pdf)
+Put--call parity, synthetic forward, static replication.
+[Word problems](chapter-20/page-375-put-call-parity-problems.pdf) · [Answers](chapter-20/page-375-put-call-parity-answers.pdf)
+
+### Lesson 376 — [Pricing in Shares](chapter-20/page-376-pricing-in-shares.pdf)
+Share measure, cash measure, relative-price martingale.
+[Word problems](chapter-20/page-376-pricing-in-shares-problems.pdf) · [Answers](chapter-20/page-376-pricing-in-shares-answers.pdf)
+
+### Lesson 377 — [Changing Numéraires](chapter-20/page-377-changing-numeraires.pdf)
+Change of numéraire, numéraire density, exchange option.
+[Word problems](chapter-20/page-377-changing-numeraires-problems.pdf) · [Answers](chapter-20/page-377-changing-numeraires-answers.pdf)
+
+### Lesson 378 — [Importance Sampling](chapter-20/page-378-importance-sampling.pdf)
+Importance sampling, rare-event simulation, variance reduction.
+[Word problems](chapter-20/page-378-importance-sampling-problems.pdf) · [Answers](chapter-20/page-378-importance-sampling-answers.pdf)
+
+### Lesson 379 — [Model Risk under Equivalent Measures](chapter-20/page-379-model-risk.pdf)
+Model risk, tail reweighting, unhedgeable risk.
+[Word problems](chapter-20/page-379-model-risk-problems.pdf) · [Answers](chapter-20/page-379-model-risk-answers.pdf)
+
+### Lesson 380 — [Synthesis: Pricing by Reweighting](chapter-20/page-380-synthesis-reweighting.pdf)
+Girsanov theorem, market price of risk, risk-neutral pricing formula.
+[Word problems](chapter-20/page-380-synthesis-reweighting-problems.pdf) · [Answers](chapter-20/page-380-synthesis-reweighting-answers.pdf)
+
+### [Chapter 20 Dictionary](chapter-20/dictionary-20.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 20 Quiz](chapter-20/quiz-20.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
