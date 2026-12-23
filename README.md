@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. All sixteen chapters are complete, from probability foundations to Brownian motion and synthesis (300 lessons).
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, begins with Chapter 17, the Itô integral.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1330,6 +1330,98 @@ Stochastic differential equation, Itô integral, Itô's lemma.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 16 Quiz](chapter-16/quiz-16.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Part II: Stochastic Calculus
+
+Beyond Paolucci's course: the Itô integral, Itô's lemma and SDEs, martingales, Girsanov, Black--Scholes, and beyond, built the same way.
+
+## Chapter 17: The Itô Integral
+
+### Lesson 301 — [The Integral That Isn't](chapter-17/page-301-integral-that-isnt.pdf)
+Evaluation point, left-endpoint sum, right-endpoint sum.
+[Word problems](chapter-17/page-301-integral-that-isnt-problems.pdf) · [Answers](chapter-17/page-301-integral-that-isnt-answers.pdf)
+
+### Lesson 302 — [Infinite Variation: Why Pathwise Sums Fail](chapter-17/page-302-infinite-variation.pdf)
+Time partition, total variation, infinite variation.
+[Word problems](chapter-17/page-302-infinite-variation-problems.pdf) · [Answers](chapter-17/page-302-infinite-variation-answers.pdf)
+
+### Lesson 303 — [Information and Timing](chapter-17/page-303-information-timing.pdf)
+Filtration, adapted process, non-anticipating.
+[Word problems](chapter-17/page-303-information-timing-problems.pdf) · [Answers](chapter-17/page-303-information-timing-answers.pdf)
+
+### Lesson 304 — [The Left-Endpoint Choice](chapter-17/page-304-left-endpoint-choice.pdf)
+Integrand, Itô sum, stochastic integral.
+[Word problems](chapter-17/page-304-left-endpoint-choice-problems.pdf) · [Answers](chapter-17/page-304-left-endpoint-choice-answers.pdf)
+
+### Lesson 305 — [Simple Processes: Positions Held Between Trades](chapter-17/page-305-simple-processes.pdf)
+Simple process, piecewise-constant integrand, holding interval.
+[Word problems](chapter-17/page-305-simple-processes-problems.pdf) · [Answers](chapter-17/page-305-simple-processes-answers.pdf)
+
+### Lesson 306 — [Integrating a Simple Process](chapter-17/page-306-simple-integral.pdf)
+Elementary integral, constant integrand, telescoping increments.
+[Word problems](chapter-17/page-306-simple-integral-problems.pdf) · [Answers](chapter-17/page-306-simple-integral-answers.pdf)
+
+### Lesson 307 — [Why the Mean Is Zero](chapter-17/page-307-mean-zero.pdf)
+Martingale difference, conditional expectation, independent increment.
+[Word problems](chapter-17/page-307-mean-zero-problems.pdf) · [Answers](chapter-17/page-307-mean-zero-answers.pdf)
+
+### Lesson 308 — [Variance of a Simple Integral](chapter-17/page-308-simple-variance.pdf)
+Diagonal term, cross term, variance decomposition.
+[Word problems](chapter-17/page-308-simple-variance-problems.pdf) · [Answers](chapter-17/page-308-simple-variance-answers.pdf)
+
+### Lesson 309 — [Approximating the Integrand](chapter-17/page-309-approximating-integrand.pdf)
+Square-integrable process, mean-square approximation, simple-process approximation.
+[Word problems](chapter-17/page-309-approximating-integrand-problems.pdf) · [Answers](chapter-17/page-309-approximating-integrand-answers.pdf)
+
+### Lesson 310 — [The Itô Isometry](chapter-17/page-310-ito-isometry.pdf)
+Itô isometry, integrand energy, variance identity.
+[Word problems](chapter-17/page-310-ito-isometry-problems.pdf) · [Answers](chapter-17/page-310-ito-isometry-answers.pdf)
+
+### Lesson 311 — [Linearity and Splitting Intervals](chapter-17/page-311-linearity-intervals.pdf)
+Linearity, interval additivity, reversing the integrand sign.
+[Word problems](chapter-17/page-311-linearity-intervals-problems.pdf) · [Answers](chapter-17/page-311-linearity-intervals-answers.pdf)
+
+### Lesson 312 — [The Integral as a Martingale](chapter-17/page-312-integral-martingale.pdf)
+Integral process, martingale property, conditional variance.
+[Word problems](chapter-17/page-312-integral-martingale-problems.pdf) · [Answers](chapter-17/page-312-integral-martingale-answers.pdf)
+
+### Lesson 313 — [Integrating B Against Itself](chapter-17/page-313-integrating-b.pdf)
+Quadratic variation, left-endpoint sum, the $B_t^2$ identity.
+[Word problems](chapter-17/page-313-integrating-b-problems.pdf) · [Answers](chapter-17/page-313-integrating-b-answers.pdf)
+
+### Lesson 314 — [Deterministic Integrands and Gaussian Integrals](chapter-17/page-314-deterministic-integrands.pdf)
+Deterministic integrand, Wiener integral, Gaussian integral process.
+[Word problems](chapter-17/page-314-deterministic-integrands-problems.pdf) · [Answers](chapter-17/page-314-deterministic-integrands-answers.pdf)
+
+### Lesson 315 — [Computing More Integrals](chapter-17/page-315-computing-integrals.pdf)
+Time-weighted integral, power integrand, combining identities.
+[Word problems](chapter-17/page-315-computing-integrals-problems.pdf) · [Answers](chapter-17/page-315-computing-integrals-answers.pdf)
+
+### Lesson 316 — [Covariance of Two Integrals](chapter-17/page-316-covariance-integrals.pdf)
+Covariation, angle bracket, correlation of integrals.
+[Word problems](chapter-17/page-316-covariance-integrals-problems.pdf) · [Answers](chapter-17/page-316-covariance-integrals-answers.pdf)
+
+### Lesson 317 — [Gains from Trading](chapter-17/page-317-gains-from-trading.pdf)
+Trading strategy, gains process, holdings process.
+[Word problems](chapter-17/page-317-gains-from-trading-problems.pdf) · [Answers](chapter-17/page-317-gains-from-trading-answers.pdf)
+
+### Lesson 318 — [Self-Financing, Previewed](chapter-17/page-318-self-financing.pdf)
+Self-financing strategy, wealth process, cash position.
+[Word problems](chapter-17/page-318-self-financing-problems.pdf) · [Answers](chapter-17/page-318-self-financing-answers.pdf)
+
+### Lesson 319 — [No Foresight, No Free Lunch](chapter-17/page-319-no-foresight.pdf)
+Anticipating integrand, look-ahead strategy, Stratonovich integral.
+[Word problems](chapter-17/page-319-no-foresight-problems.pdf) · [Answers](chapter-17/page-319-no-foresight-answers.pdf)
+
+### Lesson 320 — [Synthesis: The Integral, Built](chapter-17/page-320-integral-built.pdf)
+Itô isometry, integral process, gains process.
+[Word problems](chapter-17/page-320-integral-built-problems.pdf) · [Answers](chapter-17/page-320-integral-built-answers.pdf)
+
+### [Chapter 17 Dictionary](chapter-17/dictionary-17.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 17 Quiz](chapter-17/quiz-17.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
