@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 18, Itô's lemma and SDEs.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 19, martingales and stopping.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1510,6 +1510,94 @@ Itô process, product rule, stationary variance.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 18 Quiz](chapter-18/quiz-18.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 19: Martingales and Stopping
+
+### Lesson 341 — [Fair Games: The Martingale Condition](chapter-19/page-341-fair-games.pdf)
+Martingale, integrable process, martingale condition.
+[Word problems](chapter-19/page-341-fair-games-problems.pdf) · [Answers](chapter-19/page-341-fair-games-answers.pdf)
+
+### Lesson 342 — [Three Martingales to Know](chapter-19/page-342-three-martingales.pdf)
+Brownian motion, compensated square, variance clock.
+[Word problems](chapter-19/page-342-three-martingales-problems.pdf) · [Answers](chapter-19/page-342-three-martingales-answers.pdf)
+
+### Lesson 343 — [Submartingales and Supermartingales](chapter-19/page-343-sub-supermartingales.pdf)
+Submartingale, supermartingale, Doob decomposition.
+[Word problems](chapter-19/page-343-sub-supermartingales-problems.pdf) · [Answers](chapter-19/page-343-sub-supermartingales-answers.pdf)
+
+### Lesson 344 — [Betting on a Fair Game](chapter-19/page-344-betting-fair-game.pdf)
+Martingale transform, predictable stake, fair game.
+[Word problems](chapter-19/page-344-betting-fair-game-problems.pdf) · [Answers](chapter-19/page-344-betting-fair-game-answers.pdf)
+
+### Lesson 345 — [Stopping Times](chapter-19/page-345-stopping-times.pdf)
+Stopping time, hitting time, decidable stopping rule.
+[Word problems](chapter-19/page-345-stopping-times-problems.pdf) · [Answers](chapter-19/page-345-stopping-times-answers.pdf)
+
+### Lesson 346 — [Optional Stopping](chapter-19/page-346-optional-stopping.pdf)
+Optional stopping theorem, bounded stopping time, uniform integrability.
+[Word problems](chapter-19/page-346-optional-stopping-problems.pdf) · [Answers](chapter-19/page-346-optional-stopping-answers.pdf)
+
+### Lesson 347 — [Stopped Martingales and Wald](chapter-19/page-347-stopped-wald.pdf)
+Stopped process, stopped martingale, Wald's second identity.
+[Word problems](chapter-19/page-347-stopped-wald-problems.pdf) · [Answers](chapter-19/page-347-stopped-wald-answers.pdf)
+
+### Lesson 348 — [Ruin by Martingales](chapter-19/page-348-ruin-by-martingales.pdf)
+Two-sided exit probability, expected exit time, optional stopping theorem.
+[Word problems](chapter-19/page-348-ruin-by-martingales-problems.pdf) · [Answers](chapter-19/page-348-ruin-by-martingales-answers.pdf)
+
+### Lesson 349 — [The Exponential Martingale](chapter-19/page-349-exponential-martingale.pdf)
+Exponential martingale, likelihood ratio, normalizing factor.
+[Word problems](chapter-19/page-349-exponential-martingale-problems.pdf) · [Answers](chapter-19/page-349-exponential-martingale-answers.pdf)
+
+### Lesson 350 — [Likelihood Ratios and Tilted Worlds](chapter-19/page-350-likelihood-ratios.pdf)
+Likelihood ratio, tilted probability, drift shift.
+[Word problems](chapter-19/page-350-likelihood-ratios-problems.pdf) · [Answers](chapter-19/page-350-likelihood-ratios-answers.pdf)
+
+### Lesson 351 — [First Passage by Optional Stopping](chapter-19/page-351-first-passage-optional-stopping.pdf)
+Exponential martingale, drifted hitting probability, first passage time.
+[Word problems](chapter-19/page-351-first-passage-optional-stopping-problems.pdf) · [Answers](chapter-19/page-351-first-passage-optional-stopping-answers.pdf)
+
+### Lesson 352 — [Detecting Drift Sequentially](chapter-19/page-352-detecting-drift.pdf)
+Sequential test, log-likelihood ratio, error probability.
+[Word problems](chapter-19/page-352-detecting-drift-problems.pdf) · [Answers](chapter-19/page-352-detecting-drift-answers.pdf)
+
+### Lesson 353 — [Martingale Representation](chapter-19/page-353-martingale-representation.pdf)
+Martingale representation theorem, representing integrand, Brownian filtration.
+[Word problems](chapter-19/page-353-martingale-representation-problems.pdf) · [Answers](chapter-19/page-353-martingale-representation-answers.pdf)
+
+### Lesson 354 — [Replicating a Payoff](chapter-19/page-354-replicating-payoff.pdf)
+Replicating portfolio, terminal payoff, value process.
+[Word problems](chapter-19/page-354-replicating-payoff-problems.pdf) · [Answers](chapter-19/page-354-replicating-payoff-answers.pdf)
+
+### Lesson 355 — [Complete and Incomplete Markets](chapter-19/page-355-complete-markets.pdf)
+Complete market, incomplete market, attainable payoff.
+[Word problems](chapter-19/page-355-complete-markets-problems.pdf) · [Answers](chapter-19/page-355-complete-markets-answers.pdf)
+
+### Lesson 356 — [The Payoff Martingale](chapter-19/page-356-payoff-martingale.pdf)
+Value process, payoff martingale, hedge integrand.
+[Word problems](chapter-19/page-356-payoff-martingale-problems.pdf) · [Answers](chapter-19/page-356-payoff-martingale-answers.pdf)
+
+### Lesson 357 — [Discounted Prices and Fair Pricing](chapter-19/page-357-discounted-prices.pdf)
+Discounted price process, risk-neutral probability, numéraire.
+[Word problems](chapter-19/page-357-discounted-prices-problems.pdf) · [Answers](chapter-19/page-357-discounted-prices-answers.pdf)
+
+### Lesson 358 — [The Doubling Strategy](chapter-19/page-358-doubling-strategy.pdf)
+Doubling strategy, unbounded stake, optional stopping theorem.
+[Word problems](chapter-19/page-358-doubling-strategy-problems.pdf) · [Answers](chapter-19/page-358-doubling-strategy-answers.pdf)
+
+### Lesson 359 — [When Optional Stopping Fails](chapter-19/page-359-optional-stopping-fails.pdf)
+Uniform integrability, escaping mass, doubling strategy.
+[Word problems](chapter-19/page-359-optional-stopping-fails-problems.pdf) · [Answers](chapter-19/page-359-optional-stopping-fails-answers.pdf)
+
+### Lesson 360 — [Synthesis: Fairness as a Tool](chapter-19/page-360-synthesis-fairness.pdf)
+Martingale, optional stopping theorem, exponential martingale.
+[Word problems](chapter-19/page-360-synthesis-fairness-problems.pdf) · [Answers](chapter-19/page-360-synthesis-fairness-answers.pdf)
+
+### [Chapter 19 Dictionary](chapter-19/dictionary-19.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 19 Quiz](chapter-19/quiz-19.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
