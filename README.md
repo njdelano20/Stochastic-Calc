@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, begins with Chapter 17, the Itô integral.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 18, Itô's lemma and SDEs.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1422,6 +1422,94 @@ Itô isometry, integral process, gains process.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 17 Quiz](chapter-17/quiz-17.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 18: Itô's Lemma and Stochastic Differential Equations
+
+### Lesson 321 — [Taylor Expansion on a Rough Path](chapter-18/page-321-ito-taylor-expansion.pdf)
+Taylor expansion, squared-increment rule, Itô correction.
+[Word problems](chapter-18/page-321-ito-taylor-expansion-problems.pdf) · [Answers](chapter-18/page-321-ito-taylor-expansion-answers.pdf)
+
+### Lesson 322 — [Itô's Lemma](chapter-18/page-322-ito-lemma.pdf)
+Local drift, second-order term, time-derivative term.
+[Word problems](chapter-18/page-322-ito-lemma-problems.pdf) · [Answers](chapter-18/page-322-ito-lemma-answers.pdf)
+
+### Lesson 323 — [Itô's Lemma at Work](chapter-18/page-323-ito-lemma-examples.pdf)
+Exponential transform, logarithmic transform, power transform.
+[Word problems](chapter-18/page-323-ito-lemma-examples-problems.pdf) · [Answers](chapter-18/page-323-ito-lemma-examples-answers.pdf)
+
+### Lesson 324 — [Itô Processes](chapter-18/page-324-ito-processes.pdf)
+Itô process, drift coefficient, diffusion coefficient.
+[Word problems](chapter-18/page-324-ito-processes-problems.pdf) · [Answers](chapter-18/page-324-ito-processes-answers.pdf)
+
+### Lesson 325 — [Writing an SDE](chapter-18/page-325-writing-an-sde.pdf)
+Stochastic differential, integral form, initial condition.
+[Word problems](chapter-18/page-325-writing-an-sde-problems.pdf) · [Answers](chapter-18/page-325-writing-an-sde-answers.pdf)
+
+### Lesson 326 — [What a Solution Means](chapter-18/page-326-what-a-solution-means.pdf)
+Strong solution, weak solution, pathwise uniqueness.
+[Word problems](chapter-18/page-326-what-a-solution-means-problems.pdf) · [Answers](chapter-18/page-326-what-a-solution-means-answers.pdf)
+
+### Lesson 327 — [When Solutions Exist](chapter-18/page-327-existence-uniqueness.pdf)
+Lipschitz condition, linear-growth condition, non-explosion condition.
+[Word problems](chapter-18/page-327-existence-uniqueness-problems.pdf) · [Answers](chapter-18/page-327-existence-uniqueness-answers.pdf)
+
+### Lesson 328 — [Constant Coefficients First](chapter-18/page-328-constant-coefficients.pdf)
+Arithmetic Brownian motion, transition density, CDF and survival.
+[Word problems](chapter-18/page-328-constant-coefficients-problems.pdf) · [Answers](chapter-18/page-328-constant-coefficients-answers.pdf)
+
+### Lesson 329 — [Deriving Geometric Brownian Motion](chapter-18/page-329-deriving-gbm.pdf)
+Multiplicative noise, percentage volatility, logarithmic transform.
+[Word problems](chapter-18/page-329-deriving-gbm-problems.pdf) · [Answers](chapter-18/page-329-deriving-gbm-answers.pdf)
+
+### Lesson 330 — [GBM Mean, Median, and Risk](chapter-18/page-330-gbm-moments.pdf)
+Expected price, median price, log-return variance.
+[Word problems](chapter-18/page-330-gbm-moments-problems.pdf) · [Answers](chapter-18/page-330-gbm-moments-answers.pdf)
+
+### Lesson 331 — [The Ornstein--Uhlenbeck Process](chapter-18/page-331-ornstein-uhlenbeck.pdf)
+Mean-reversion speed, long-run level, stationary variance.
+[Word problems](chapter-18/page-331-ornstein-uhlenbeck-problems.pdf) · [Answers](chapter-18/page-331-ornstein-uhlenbeck-answers.pdf)
+
+### Lesson 332 — [Vasicek Interest Rates](chapter-18/page-332-vasicek-rates.pdf)
+Short rate, rate volatility, negative-rate probability.
+[Word problems](chapter-18/page-332-vasicek-rates-problems.pdf) · [Answers](chapter-18/page-332-vasicek-rates-answers.pdf)
+
+### Lesson 333 — [OU Moments and Forecasts](chapter-18/page-333-ou-forecasts.pdf)
+Forecast variance, correlation time, autocorrelation decay.
+[Word problems](chapter-18/page-333-ou-forecasts-problems.pdf) · [Answers](chapter-18/page-333-ou-forecasts-answers.pdf)
+
+### Lesson 334 — [The Itô Product Rule](chapter-18/page-334-ito-product-rule.pdf)
+Product rule, quadratic covariation, covariation correction.
+[Word problems](chapter-18/page-334-ito-product-rule-problems.pdf) · [Answers](chapter-18/page-334-ito-product-rule-answers.pdf)
+
+### Lesson 335 — [Quotients and Ratios](chapter-18/page-335-quotients-and-ratios.pdf)
+Ratio process, relative price, inverse process.
+[Word problems](chapter-18/page-335-quotients-and-ratios-problems.pdf) · [Answers](chapter-18/page-335-quotients-and-ratios-answers.pdf)
+
+### Lesson 336 — [Changing Variables](chapter-18/page-336-changing-variables.pdf)
+Lamperti transform, variance-stabilizing transform, scale transform.
+[Word problems](chapter-18/page-336-changing-variables-problems.pdf) · [Answers](chapter-18/page-336-changing-variables-answers.pdf)
+
+### Lesson 337 — [Itô's Lemma in Several Variables](chapter-18/page-337-multidimensional-ito.pdf)
+Correlated Brownian motions, cross-partial term, covariance matrix.
+[Word problems](chapter-18/page-337-multidimensional-ito-problems.pdf) · [Answers](chapter-18/page-337-multidimensional-ito-answers.pdf)
+
+### Lesson 338 — [Portfolio Wealth as an SDE](chapter-18/page-338-portfolio-wealth.pdf)
+Allocation fraction, portfolio drift, portfolio volatility.
+[Word problems](chapter-18/page-338-portfolio-wealth-problems.pdf) · [Answers](chapter-18/page-338-portfolio-wealth-answers.pdf)
+
+### Lesson 339 — [Mean-Reverting Spreads](chapter-18/page-339-mean-reverting-spreads.pdf)
+Spread process, hedge ratio, entry threshold.
+[Word problems](chapter-18/page-339-mean-reverting-spreads-problems.pdf) · [Answers](chapter-18/page-339-mean-reverting-spreads-answers.pdf)
+
+### Lesson 340 — [Synthesis: From Noise to Dynamics](chapter-18/page-340-synthesis-dynamics.pdf)
+Itô process, product rule, stationary variance.
+[Word problems](chapter-18/page-340-synthesis-dynamics-problems.pdf) · [Answers](chapter-18/page-340-synthesis-dynamics-answers.pdf)
+
+### [Chapter 18 Dictionary](chapter-18/dictionary-18.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 18 Quiz](chapter-18/quiz-18.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
