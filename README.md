@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 21, Black--Scholes.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 22, Feynman--Kac and pricing PDEs.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1774,6 +1774,94 @@ Black--Scholes formula, delta hedging, implied volatility.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 21 Quiz](chapter-21/quiz-21.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 22: Feynman--Kac and Pricing PDEs
+
+### Lesson 401 — [The Pricing Function and Its Equation](chapter-22/page-401-pricing-function-equation.pdf)
+Terminal condition, payoff function, backward-in-time problem.
+[Word problems](chapter-22/page-401-pricing-function-equation-problems.pdf) · [Answers](chapter-22/page-401-pricing-function-equation-answers.pdf)
+
+### Lesson 402 — [The Discounted Value Is a Martingale](chapter-22/page-402-discounted-value-martingale.pdf)
+Discounted value process, zero-drift condition, It\^o expansion.
+[Word problems](chapter-22/page-402-discounted-value-martingale-problems.pdf) · [Answers](chapter-22/page-402-discounted-value-martingale-answers.pdf)
+
+### Lesson 403 — [The Black--Scholes PDE](chapter-22/page-403-black-scholes-pde.pdf)
+Black--Scholes PDE, drift term, convexity term.
+[Word problems](chapter-22/page-403-black-scholes-pde-problems.pdf) · [Answers](chapter-22/page-403-black-scholes-pde-answers.pdf)
+
+### Lesson 404 — [The Theta--Gamma Budget](chapter-22/page-404-theta-gamma-budget.pdf)
+Theta, gamma, theta--gamma relation.
+[Word problems](chapter-22/page-404-theta-gamma-budget-problems.pdf) · [Answers](chapter-22/page-404-theta-gamma-budget-answers.pdf)
+
+### Lesson 405 — [The Diffusion Generator](chapter-22/page-405-diffusion-generator.pdf)
+Diffusion generator, infinitesimal mean, infinitesimal variance.
+[Word problems](chapter-22/page-405-diffusion-generator-problems.pdf) · [Answers](chapter-22/page-405-diffusion-generator-answers.pdf)
+
+### Lesson 406 — [The Feynman--Kac Formula](chapter-22/page-406-feynman-kac-formula.pdf)
+Feynman--Kac formula, running reward, killing rate.
+[Word problems](chapter-22/page-406-feynman-kac-formula-problems.pdf) · [Answers](chapter-22/page-406-feynman-kac-formula-answers.pdf)
+
+### Lesson 407 — [The Verification Direction](chapter-22/page-407-verification-direction.pdf)
+Verification argument, true martingale condition, classical solution.
+[Word problems](chapter-22/page-407-verification-direction-problems.pdf) · [Answers](chapter-22/page-407-verification-direction-answers.pdf)
+
+### Lesson 408 — [Kolmogorov Backward, Revisited](chapter-22/page-408-kolmogorov-backward-revisited.pdf)
+Probabilistic solution, expectation representation, PDE--expectation duality.
+[Word problems](chapter-22/page-408-kolmogorov-backward-revisited-problems.pdf) · [Answers](chapter-22/page-408-kolmogorov-backward-revisited-answers.pdf)
+
+### Lesson 409 — [Barrier Options](chapter-22/page-409-barrier-options.pdf)
+Barrier option, knock-out option, knock-in option, barrier level.
+[Word problems](chapter-22/page-409-barrier-options-problems.pdf) · [Answers](chapter-22/page-409-barrier-options-answers.pdf)
+
+### Lesson 410 — [The Method of Images](chapter-22/page-410-method-of-images.pdf)
+Method of images, image term, reflection formula.
+[Word problems](chapter-22/page-410-method-of-images-problems.pdf) · [Answers](chapter-22/page-410-method-of-images-answers.pdf)
+
+### Lesson 411 — [Digital Options](chapter-22/page-411-digital-options.pdf)
+Digital option, cash-or-nothing option, asset-or-nothing option.
+[Word problems](chapter-22/page-411-digital-options-problems.pdf) · [Answers](chapter-22/page-411-digital-options-answers.pdf)
+
+### Lesson 412 — [Boundary Behavior and Smoothing](chapter-22/page-412-boundary-behavior.pdf)
+Asymptotic boundary condition, payoff smoothing, growth restriction.
+[Word problems](chapter-22/page-412-boundary-behavior-problems.pdf) · [Answers](chapter-22/page-412-boundary-behavior-answers.pdf)
+
+### Lesson 413 — [Finite Differences on a Grid](chapter-22/page-413-finite-differences.pdf)
+Finite-difference scheme, spatial grid, grid spacing.
+[Word problems](chapter-22/page-413-finite-differences-problems.pdf) · [Answers](chapter-22/page-413-finite-differences-answers.pdf)
+
+### Lesson 414 — [The Explicit Scheme and Stability](chapter-22/page-414-explicit-scheme-stability.pdf)
+Explicit scheme, stability restriction, implicit scheme.
+[Word problems](chapter-22/page-414-explicit-scheme-stability-problems.pdf) · [Answers](chapter-22/page-414-explicit-scheme-stability-answers.pdf)
+
+### Lesson 415 — [The Tree as a Discretization](chapter-22/page-415-tree-as-discretization.pdf)
+Log-price grid, trinomial scheme.
+[Word problems](chapter-22/page-415-tree-as-discretization-problems.pdf) · [Answers](chapter-22/page-415-tree-as-discretization-answers.pdf)
+
+### Lesson 416 — [Monte Carlo versus the PDE](chapter-22/page-416-monte-carlo-versus-pde.pdf)
+Curse of dimensionality, grid method.
+[Word problems](chapter-22/page-416-monte-carlo-versus-pde-problems.pdf) · [Answers](chapter-22/page-416-monte-carlo-versus-pde-answers.pdf)
+
+### Lesson 417 — [The Bond Pricing PDE](chapter-22/page-417-bond-pricing-pde.pdf)
+Zero-coupon bond, affine term structure, bond price function.
+[Word problems](chapter-22/page-417-bond-pricing-pde-problems.pdf) · [Answers](chapter-22/page-417-bond-pricing-pde-answers.pdf)
+
+### Lesson 418 — [The Vasicek Yield Curve](chapter-22/page-418-vasicek-yield-curve.pdf)
+Term structure, yield curve, short-rate model.
+[Word problems](chapter-22/page-418-vasicek-yield-curve-problems.pdf) · [Answers](chapter-22/page-418-vasicek-yield-curve-answers.pdf)
+
+### Lesson 419 — [American Options: A Preview](chapter-22/page-419-american-preview.pdf)
+American option, variational inequality, free boundary, early-exercise premium.
+[Word problems](chapter-22/page-419-american-preview-problems.pdf) · [Answers](chapter-22/page-419-american-preview-answers.pdf)
+
+### Lesson 420 — [Synthesis: Expectation and PDE](chapter-22/page-420-synthesis-feynman-kac.pdf)
+Feynman--Kac formula, Black--Scholes PDE, barrier option.
+[Word problems](chapter-22/page-420-synthesis-feynman-kac-problems.pdf) · [Answers](chapter-22/page-420-synthesis-feynman-kac-answers.pdf)
+
+### [Chapter 22 Dictionary](chapter-22/dictionary-22.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 22 Quiz](chapter-22/quiz-22.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
