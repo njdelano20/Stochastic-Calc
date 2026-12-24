@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 23, American options and optimal stopping.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, is complete: Chapters 17--24, from the Itô integral through American options to Beyond Black--Scholes (460 lessons in all).
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1950,6 +1950,94 @@ Optimal stopping problem, free boundary, early-exercise premium.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 23 Quiz](chapter-23/quiz-23.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 24: Beyond Black--Scholes
+
+### Lesson 441 — [The Volatility Surface](chapter-24/page-441-volatility-surface.pdf)
+Implied-volatility surface, at-the-money volatility, volatility skew.
+[Word problems](chapter-24/page-441-volatility-surface-problems.pdf) · [Answers](chapter-24/page-441-volatility-surface-answers.pdf)
+
+### Lesson 442 — [What the Smile Says About Tails](chapter-24/page-442-smile-and-tails.pdf)
+Fat tails, excess kurtosis, return skewness.
+[Word problems](chapter-24/page-442-smile-and-tails-problems.pdf) · [Answers](chapter-24/page-442-smile-and-tails-answers.pdf)
+
+### Lesson 443 — [Breeden--Litzenberger: Density from Call Prices](chapter-24/page-443-breeden-litzenberger.pdf)
+Risk-neutral density, butterfly spread, Breeden--Litzenberger identity.
+[Word problems](chapter-24/page-443-breeden-litzenberger-problems.pdf) · [Answers](chapter-24/page-443-breeden-litzenberger-answers.pdf)
+
+### Lesson 444 — [The Variance Risk Premium](chapter-24/page-444-variance-risk-premium.pdf)
+Variance risk premium, crash insurance, tail hedge.
+[Word problems](chapter-24/page-444-variance-risk-premium-problems.pdf) · [Answers](chapter-24/page-444-variance-risk-premium-answers.pdf)
+
+### Lesson 445 — [Local Volatility](chapter-24/page-445-local-volatility.pdf)
+Local volatility, instantaneous variance, volatility function.
+[Word problems](chapter-24/page-445-local-volatility-problems.pdf) · [Answers](chapter-24/page-445-local-volatility-answers.pdf)
+
+### Lesson 446 — [The Dupire Formula](chapter-24/page-446-dupire-formula.pdf)
+Dupire formula, call-price surface, no-arbitrage constraints.
+[Word problems](chapter-24/page-446-dupire-formula-problems.pdf) · [Answers](chapter-24/page-446-dupire-formula-answers.pdf)
+
+### Lesson 447 — [Calibrating Local Volatility](chapter-24/page-447-calibrating-local-volatility.pdf)
+Calibration, vanilla option, calibration error.
+[Word problems](chapter-24/page-447-calibrating-local-volatility-problems.pdf) · [Answers](chapter-24/page-447-calibrating-local-volatility-answers.pdf)
+
+### Lesson 448 — [The Forward Smile Problem](chapter-24/page-448-forward-smile.pdf)
+Forward smile, sticky strike, sticky delta.
+[Word problems](chapter-24/page-448-forward-smile-problems.pdf) · [Answers](chapter-24/page-448-forward-smile-answers.pdf)
+
+### Lesson 449 — [The Heston Model](chapter-24/page-449-heston-model.pdf)
+Stochastic volatility, Heston model, variance process.
+[Word problems](chapter-24/page-449-heston-model-problems.pdf) · [Answers](chapter-24/page-449-heston-model-answers.pdf)
+
+### Lesson 450 — [Leverage: Spot and Volatility Together](chapter-24/page-450-leverage-effect.pdf)
+Leverage effect, spot--volatility correlation, vol-of-vol.
+[Word problems](chapter-24/page-450-leverage-effect-problems.pdf) · [Answers](chapter-24/page-450-leverage-effect-answers.pdf)
+
+### Lesson 451 — [Pricing with Stochastic Volatility](chapter-24/page-451-heston-pricing.pdf)
+Characteristic function, affine model, Fourier inversion.
+[Word problems](chapter-24/page-451-heston-pricing-problems.pdf) · [Answers](chapter-24/page-451-heston-pricing-answers.pdf)
+
+### Lesson 452 — [Variance Swaps and Volatility Hedging](chapter-24/page-452-variance-swaps.pdf)
+Variance swap, variance strike, volatility hedging.
+[Word problems](chapter-24/page-452-variance-swaps-problems.pdf) · [Answers](chapter-24/page-452-variance-swaps-answers.pdf)
+
+### Lesson 453 — [Merton Jump-Diffusion](chapter-24/page-453-merton-jump-diffusion.pdf)
+Jump-diffusion, Merton model, log-jump distribution.
+[Word problems](chapter-24/page-453-merton-jump-diffusion-problems.pdf) · [Answers](chapter-24/page-453-merton-jump-diffusion-answers.pdf)
+
+### Lesson 454 — [Pricing Jumps: The Merton Series](chapter-24/page-454-merton-series.pdf)
+Merton series, jump compensator, jump risk premium.
+[Word problems](chapter-24/page-454-merton-series-problems.pdf) · [Answers](chapter-24/page-454-merton-series-answers.pdf)
+
+### Lesson 455 — [Hedging When Prices Jump](chapter-24/page-455-hedging-with-jumps.pdf)
+Gap risk, hedge slippage, residual hedge error.
+[Word problems](chapter-24/page-455-hedging-with-jumps-problems.pdf) · [Answers](chapter-24/page-455-hedging-with-jumps-answers.pdf)
+
+### Lesson 456 — [The Crash Premium](chapter-24/page-456-crash-premium.pdf)
+Crash premium, disaster state, insurance drag.
+[Word problems](chapter-24/page-456-crash-premium-problems.pdf) · [Answers](chapter-24/page-456-crash-premium-answers.pdf)
+
+### Lesson 457 — [One Market, Every Lens](chapter-24/page-457-many-lenses.pdf)
+Counting process, stationary distribution, renewal reward theorem, M/M/1 queue, Brownian motion, Girsanov theorem, Black--Scholes formula, volatility smile.
+[Word problems](chapter-24/page-457-many-lenses-problems.pdf) · [Answers](chapter-24/page-457-many-lenses-answers.pdf)
+
+### Lesson 458 — [Model Risk](chapter-24/page-458-model-risk.pdf)
+Calibration risk, extrapolation risk, hedge-model mismatch.
+[Word problems](chapter-24/page-458-model-risk-problems.pdf) · [Answers](chapter-24/page-458-model-risk-answers.pdf)
+
+### Lesson 459 — [Rough Volatility and Signatures](chapter-24/page-459-rough-volatility.pdf)
+Rough volatility, Hurst exponent, signature method.
+[Word problems](chapter-24/page-459-rough-volatility-problems.pdf) · [Answers](chapter-24/page-459-rough-volatility-answers.pdf)
+
+### Lesson 460 — [Synthesis: The Whole Book in One Market](chapter-24/page-460-closing-synthesis.pdf)
+Risk-neutral pricing formula, delta hedging, model risk.
+[Word problems](chapter-24/page-460-closing-synthesis-problems.pdf) · [Answers](chapter-24/page-460-closing-synthesis-answers.pdf)
+
+### [Chapter 24 Dictionary](chapter-24/dictionary-24.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 24 Quiz](chapter-24/quiz-24.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
