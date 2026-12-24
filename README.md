@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 22, Feynman--Kac and pricing PDEs.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 23, American options and optimal stopping.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1862,6 +1862,94 @@ Feynman--Kac formula, Black--Scholes PDE, barrier option.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 22 Quiz](chapter-22/quiz-22.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 23: American Options and Optimal Stopping
+
+### Lesson 421 — [Exercise and Continuation Regions](chapter-23/page-421-exercise-regions.pdf)
+Exercise region, continuation region, immediate-exercise value.
+[Word problems](chapter-23/page-421-exercise-regions-problems.pdf) · [Answers](chapter-23/page-421-exercise-regions-answers.pdf)
+
+### Lesson 422 — [Why the Dividend-Free Call Waits](chapter-23/page-422-call-never-early.pdf)
+Dividend-free call, dominance bound, strike-payment cost.
+[Word problems](chapter-23/page-422-call-never-early-problems.pdf) · [Answers](chapter-23/page-422-call-never-early-answers.pdf)
+
+### Lesson 423 — [Why the Put Exercises Early](chapter-23/page-423-put-early-exercise.pdf)
+Interest on the strike, insurance value, exercise incentive.
+[Word problems](chapter-23/page-423-put-early-exercise-problems.pdf) · [Answers](chapter-23/page-423-put-early-exercise-answers.pdf)
+
+### Lesson 424 — [The Early-Exercise Premium, Decomposed](chapter-23/page-424-premium-decomposition.pdf)
+Intrinsic-value floor, European-value floor, premium decomposition.
+[Word problems](chapter-23/page-424-premium-decomposition-problems.pdf) · [Answers](chapter-23/page-424-premium-decomposition-answers.pdf)
+
+### Lesson 425 — [Optimal Stopping: The Value of Choosing When](chapter-23/page-425-optimal-stopping-value.pdf)
+Optimal stopping problem, admissible stopping time, optimal exercise time.
+[Word problems](chapter-23/page-425-optimal-stopping-value-problems.pdf) · [Answers](chapter-23/page-425-optimal-stopping-value-answers.pdf)
+
+### Lesson 426 — [The Snell Envelope](chapter-23/page-426-snell-envelope.pdf)
+Snell envelope, obstacle process, smallest supermartingale.
+[Word problems](chapter-23/page-426-snell-envelope-problems.pdf) · [Answers](chapter-23/page-426-snell-envelope-answers.pdf)
+
+### Lesson 427 — [Dynamic Programming on a Tree](chapter-23/page-427-dynamic-programming.pdf)
+Dynamic programming principle, continuation value, backward induction.
+[Word problems](chapter-23/page-427-dynamic-programming-problems.pdf) · [Answers](chapter-23/page-427-dynamic-programming-answers.pdf)
+
+### Lesson 428 — [Reading the Boundary off a Tree](chapter-23/page-428-tree-exercise-boundary.pdf)
+Exercise node, continuation node, boundary estimate.
+[Word problems](chapter-23/page-428-tree-exercise-boundary-problems.pdf) · [Answers](chapter-23/page-428-tree-exercise-boundary-answers.pdf)
+
+### Lesson 429 — [The Obstacle Problem](chapter-23/page-429-obstacle-problem.pdf)
+Obstacle problem, complementarity condition, PDE residual.
+[Word problems](chapter-23/page-429-obstacle-problem-problems.pdf) · [Answers](chapter-23/page-429-obstacle-problem-answers.pdf)
+
+### Lesson 430 — [Value Matching and Smooth Pasting](chapter-23/page-430-smooth-pasting.pdf)
+Value matching, smooth pasting, delta continuity.
+[Word problems](chapter-23/page-430-smooth-pasting-problems.pdf) · [Answers](chapter-23/page-430-smooth-pasting-answers.pdf)
+
+### Lesson 431 — [The Perpetual American Put](chapter-23/page-431-perpetual-american-put.pdf)
+Perpetual American put, critical exercise price, power solution.
+[Word problems](chapter-23/page-431-perpetual-american-put-problems.pdf) · [Answers](chapter-23/page-431-perpetual-american-put-answers.pdf)
+
+### Lesson 432 — [The Finite-Maturity Boundary](chapter-23/page-432-finite-maturity-boundary.pdf)
+Time-dependent exercise boundary, near-expiry boundary, perpetual limit.
+[Word problems](chapter-23/page-432-finite-maturity-boundary-problems.pdf) · [Answers](chapter-23/page-432-finite-maturity-boundary-answers.pdf)
+
+### Lesson 433 — [American Pricing on a Binomial Tree](chapter-23/page-433-american-binomial-tree.pdf)
+American tree recursion, nodewise maximum, early-exercise check.
+[Word problems](chapter-23/page-433-american-binomial-tree-problems.pdf) · [Answers](chapter-23/page-433-american-binomial-tree-answers.pdf)
+
+### Lesson 434 — [Finite Differences with a Constraint](chapter-23/page-434-constrained-finite-differences.pdf)
+Constraint projection, penalty method, projected sweep.
+[Word problems](chapter-23/page-434-constrained-finite-differences-problems.pdf) · [Answers](chapter-23/page-434-constrained-finite-differences-answers.pdf)
+
+### Lesson 435 — [Longstaff--Schwartz Monte Carlo](chapter-23/page-435-longstaff-schwartz.pdf)
+Longstaff--Schwartz method, regression continuation estimate, in-sample exercise bias.
+[Word problems](chapter-23/page-435-longstaff-schwartz-problems.pdf) · [Answers](chapter-23/page-435-longstaff-schwartz-answers.pdf)
+
+### Lesson 436 — [Bermudan Options](chapter-23/page-436-bermudan-options.pdf)
+Bermudan option, exercise dates, Bermudan premium.
+[Word problems](chapter-23/page-436-bermudan-options-problems.pdf) · [Answers](chapter-23/page-436-bermudan-options-answers.pdf)
+
+### Lesson 437 — [Dividends and Early Exercise](chapter-23/page-437-dividends-early-exercise.pdf)
+Ex-dividend date, dividend capture, critical dividend.
+[Word problems](chapter-23/page-437-dividends-early-exercise-problems.pdf) · [Answers](chapter-23/page-437-dividends-early-exercise-answers.pdf)
+
+### Lesson 438 — [Real Options: The Option to Wait](chapter-23/page-438-real-options.pdf)
+Real option, investment threshold, option to wait.
+[Word problems](chapter-23/page-438-real-options-problems.pdf) · [Answers](chapter-23/page-438-real-options-answers.pdf)
+
+### Lesson 439 — [Callable Bonds](chapter-23/page-439-callable-bonds.pdf)
+Callable bond, call schedule, call protection.
+[Word problems](chapter-23/page-439-callable-bonds-problems.pdf) · [Answers](chapter-23/page-439-callable-bonds-answers.pdf)
+
+### Lesson 440 — [Synthesis: Choosing When](chapter-23/page-440-synthesis-american-options.pdf)
+Optimal stopping problem, free boundary, early-exercise premium.
+[Word problems](chapter-23/page-440-synthesis-american-options-problems.pdf) · [Answers](chapter-23/page-440-synthesis-american-options-answers.pdf)
+
+### [Chapter 23 Dictionary](chapter-23/dictionary-23.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 23 Quiz](chapter-23/quiz-23.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
