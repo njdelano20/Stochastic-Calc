@@ -1,6 +1,6 @@
 # Stochastic Processes: A Problem-Driven Textbook
 
-A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 20, Girsanov and change of measure.
+A textbook built from Roman Paolucci's Free College Stochastic Processes course. One page per homework problem: each page teaches exactly the concepts that problem needs, then works a symbolic sample problem, then drills five distinct word problems. Part I is complete: sixteen chapters from probability foundations to Brownian motion and synthesis (300 lessons). Part II, stochastic calculus proper, runs from Chapter 17, the Itô integral, through Chapter 21, Black--Scholes.
 
 **The whole book:** [textbook.pdf](textbook.pdf)
 
@@ -1686,6 +1686,94 @@ Girsanov theorem, market price of risk, risk-neutral pricing formula.
 Every term in this chapter, in the order it first appears, one line each.
 
 ### [Chapter 20 Quiz](chapter-20/quiz-20.pdf)
+Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
+
+## Chapter 21: Black--Scholes
+
+### Lesson 381 — [European Options and Moneyness](chapter-21/page-381-european-options.pdf)
+European option, put option, moneyness.
+[Word problems](chapter-21/page-381-european-options-problems.pdf) · [Answers](chapter-21/page-381-european-options-answers.pdf)
+
+### Lesson 382 — [The Lognormal Terminal Price](chapter-21/page-382-lognormal-terminal-price.pdf)
+Standardized log return, exercise event, median terminal price.
+[Word problems](chapter-21/page-382-lognormal-terminal-price-problems.pdf) · [Answers](chapter-21/page-382-lognormal-terminal-price-answers.pdf)
+
+### Lesson 383 — [The Call Price as an Expectation](chapter-21/page-383-call-price-expectation.pdf)
+Share leg, strike leg, exercise probability.
+[Word problems](chapter-21/page-383-call-price-expectation-problems.pdf) · [Answers](chapter-21/page-383-call-price-expectation-answers.pdf)
+
+### Lesson 384 — [Completing the Square](chapter-21/page-384-completing-the-square.pdf)
+Completing the square, $d_2$, $d_1$.
+[Word problems](chapter-21/page-384-completing-the-square-problems.pdf) · [Answers](chapter-21/page-384-completing-the-square-answers.pdf)
+
+### Lesson 385 — [The Black--Scholes Call Formula](chapter-21/page-385-black-scholes-call.pdf)
+Intrinsic value, time value, no-arbitrage bounds.
+[Word problems](chapter-21/page-385-black-scholes-call-problems.pdf) · [Answers](chapter-21/page-385-black-scholes-call-answers.pdf)
+
+### Lesson 386 — [The Put Formula and Parity](chapter-21/page-386-put-formula-parity.pdf)
+Put price, parity check, protective put.
+[Word problems](chapter-21/page-386-put-formula-parity-problems.pdf) · [Answers](chapter-21/page-386-put-formula-parity-answers.pdf)
+
+### Lesson 387 — [Limits of the Formula](chapter-21/page-387-limits-of-formula.pdf)
+Zero-volatility limit, expiry limit, deep moneyness.
+[Word problems](chapter-21/page-387-limits-of-formula-problems.pdf) · [Answers](chapter-21/page-387-limits-of-formula-answers.pdf)
+
+### Lesson 388 — [Dividend Yield](chapter-21/page-388-dividend-yield.pdf)
+Dividend yield, dividend-adjusted spot, carry adjustment.
+[Word problems](chapter-21/page-388-dividend-yield-problems.pdf) · [Answers](chapter-21/page-388-dividend-yield-answers.pdf)
+
+### Lesson 389 — [Delta](chapter-21/page-389-delta.pdf)
+Delta, call delta, put delta.
+[Word problems](chapter-21/page-389-delta-problems.pdf) · [Answers](chapter-21/page-389-delta-answers.pdf)
+
+### Lesson 390 — [The Replicating Portfolio](chapter-21/page-390-replicating-portfolio.pdf)
+Hedge portfolio, cash leg, delta replication.
+[Word problems](chapter-21/page-390-replicating-portfolio-problems.pdf) · [Answers](chapter-21/page-390-replicating-portfolio-answers.pdf)
+
+### Lesson 391 — [Gamma](chapter-21/page-391-gamma.pdf)
+Gamma, option convexity, delta slope.
+[Word problems](chapter-21/page-391-gamma-problems.pdf) · [Answers](chapter-21/page-391-gamma-answers.pdf)
+
+### Lesson 392 — [Discrete Hedging Error](chapter-21/page-392-hedging-error.pdf)
+Hedging error, discrete rebalancing, gamma profit and loss.
+[Word problems](chapter-21/page-392-hedging-error-problems.pdf) · [Answers](chapter-21/page-392-hedging-error-answers.pdf)
+
+### Lesson 393 — [Why the Drift Never Appears](chapter-21/page-393-why-mu-never-appears.pdf)
+Drift independence, physical drift, pricing drift.
+[Word problems](chapter-21/page-393-why-mu-never-appears-problems.pdf) · [Answers](chapter-21/page-393-why-mu-never-appears-answers.pdf)
+
+### Lesson 394 — [The Greeks](chapter-21/page-394-greeks.pdf)
+Greeks, option sensitivity, finite-difference Greek.
+[Word problems](chapter-21/page-394-greeks-problems.pdf) · [Answers](chapter-21/page-394-greeks-answers.pdf)
+
+### Lesson 395 — [Vega and Rho](chapter-21/page-395-vega-rho.pdf)
+Vega, rho, volatility point.
+[Word problems](chapter-21/page-395-vega-rho-problems.pdf) · [Answers](chapter-21/page-395-vega-rho-answers.pdf)
+
+### Lesson 396 — [Theta and Time Decay](chapter-21/page-396-theta-time-decay.pdf)
+Theta, time decay, theta--gamma relation.
+[Word problems](chapter-21/page-396-theta-time-decay-problems.pdf) · [Answers](chapter-21/page-396-theta-time-decay-answers.pdf)
+
+### Lesson 397 — [Hedging a Book](chapter-21/page-397-hedging-a-book.pdf)
+Delta-neutral, net delta, net gamma.
+[Word problems](chapter-21/page-397-hedging-a-book-problems.pdf) · [Answers](chapter-21/page-397-hedging-a-book-answers.pdf)
+
+### Lesson 398 — [Inverting for Implied Volatility](chapter-21/page-398-implied-volatility-inversion.pdf)
+Implied-volatility inversion, Newton iteration, starting guess.
+[Word problems](chapter-21/page-398-implied-volatility-inversion-problems.pdf) · [Answers](chapter-21/page-398-implied-volatility-inversion-answers.pdf)
+
+### Lesson 399 — [The Binomial Tree Limit](chapter-21/page-399-binomial-tree-limit.pdf)
+Binomial tree, risk-neutral up probability, tree limit.
+[Word problems](chapter-21/page-399-binomial-tree-limit-problems.pdf) · [Answers](chapter-21/page-399-binomial-tree-limit-answers.pdf)
+
+### Lesson 400 — [Synthesis: The Formula and Its Hedge](chapter-21/page-400-synthesis-black-scholes.pdf)
+Black--Scholes formula, delta hedging, implied volatility.
+[Word problems](chapter-21/page-400-synthesis-black-scholes-problems.pdf) · [Answers](chapter-21/page-400-synthesis-black-scholes-answers.pdf)
+
+### [Chapter 21 Dictionary](chapter-21/dictionary-21.pdf)
+Every term in this chapter, in the order it first appears, one line each.
+
+### [Chapter 21 Quiz](chapter-21/quiz-21.pdf)
 Twenty fresh problems, one for each lesson. The answers are not in this repo — take it alone and send your work for grading.
 
 ### [Glossary](glossary.pdf)
